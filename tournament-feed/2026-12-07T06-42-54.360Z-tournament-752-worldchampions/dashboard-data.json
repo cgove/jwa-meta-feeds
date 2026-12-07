@@ -1,0 +1,6139 @@
+{
+  "captured_at": "2026-12-07T06:42:54.360Z",
+  "captured_team_count": 100,
+  "display_rules": {
+    "show_enhancements": true,
+    "show_levels": true,
+    "show_stat_boosts": false,
+    "standardized_level": null
+  },
+  "event": {
+    "is_arena": false,
+    "name": "[Tournament] NEW TOURNAMENT LAUNCH! (Jurassic Masters)",
+    "ladder": "worldchampions",
+    "standardized_level": null,
+    "stat_boosts_enabled": false,
+    "tournament_rules": [
+      {
+        "kind": "format",
+        "label": "Advantage (No Boosts)"
+      },
+      {
+        "kind": "rarity",
+        "label": "Observed Rarities",
+        "values": [
+          "Common",
+          "Rare",
+          "Epic",
+          "Legendary"
+        ]
+      }
+    ],
+    "starts_at_unix_ms": 1796396400000,
+    "ends_at_unix_ms": 1796655600000
+  },
+  "leaderboard_id": "752",
+  "anonymized_teams": [
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 1
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 2
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 3
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 4
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e3412f7cb1dec4e44baae909d0e2c481",
+          "display_name": "Deinotops",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 5
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 6
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 7
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 8
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "ec554f4fe22e3a24db724c73c39ae614",
+          "display_name": "Tiger",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 9
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 10
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 11
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 12
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 13
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 14
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 15
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 16
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 17
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 18
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 19
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 20
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "436b729c9f9219747b428224aa19bf3b",
+          "display_name": "Wuerhosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 21
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 22
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 23
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "72d8dd9812549fe439a4eae20023aa15",
+          "display_name": "Tyrannosaurus Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 24
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 25
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 26
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "436b729c9f9219747b428224aa19bf3b",
+          "display_name": "Wuerhosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 27
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec554f4fe22e3a24db724c73c39ae614",
+          "display_name": "Tiger",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 28
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 29
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 30
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 31
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e3412f7cb1dec4e44baae909d0e2c481",
+          "display_name": "Deinotops",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 32
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 33
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 34
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 35
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 36
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 37
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e3412f7cb1dec4e44baae909d0e2c481",
+          "display_name": "Deinotops",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "624a3e694f9a3bc4fb83413691a5f387",
+          "display_name": "Tyrannosaur Buck",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 38
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 39
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 40
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 41
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "436b729c9f9219747b428224aa19bf3b",
+          "display_name": "Wuerhosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 42
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 43
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 44
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 45
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 46
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 47
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 48
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "3173696858bb97e429a4bcd482906128",
+          "display_name": "Saurolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec554f4fe22e3a24db724c73c39ae614",
+          "display_name": "Tiger",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e3412f7cb1dec4e44baae909d0e2c481",
+          "display_name": "Deinotops",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 49
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 50
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3173696858bb97e429a4bcd482906128",
+          "display_name": "Saurolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "283bbe3ba3bc93c4680919d245126853",
+          "display_name": "Megistotherium",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 51
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 52
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 53
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 54
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 55
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "76be3c728389e33418e10ab4ad462c2c",
+          "display_name": "Compsognathus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "21a1eae473431724db869e40fd6d3922",
+          "display_name": "Concakuis",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 56
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 57
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 58
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "0ccb9325667eaf0459daf13abec4f9fd",
+          "display_name": "Suchotator",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 59
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 60
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "530b86dbedefeeb4cad8e47a2242b380",
+          "display_name": "Titanoboa",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 61
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 62
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 63
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "624a3e694f9a3bc4fb83413691a5f387",
+          "display_name": "Tyrannosaur Buck",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 64
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a0ed4c47d5a424f4bac071aec0daf3e4",
+          "display_name": "Shantunrax",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d482657c2d972cb4484980eaeb389d0f",
+          "display_name": "Nodopatotitan",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2fa5416c32f4887408d9e3a27da5a316",
+          "display_name": "Argentinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "ff2eeafd5a983e44085253bb1b0d7f47",
+          "display_name": "Diplodocus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ebde0db107ca897418bf6e6fd16fe7c8",
+          "display_name": "Ampelosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "76ef806c06264fa4d90090f90b8a39e0",
+          "display_name": "Titanosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 65
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c706ca51760945744be6d0b1c82007d0",
+          "display_name": "Titanotor",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "43e3ebca4d814ea46ab736f4b7312893",
+          "display_name": "Red",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "3b83967e961ef444184c30758eac14c7",
+          "display_name": "Rebirth Spinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "563cbf85b2ad7c14793c1771bd837001",
+          "display_name": "Rebirth Spinosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 66
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d71fe4d219cfc2d4aa646fd805413290",
+          "display_name": "Pulmonoscorpius",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "76ef806c06264fa4d90090f90b8a39e0",
+          "display_name": "Titanosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d91bc2d858c59349aa848f8c2753a34",
+          "display_name": "Giganotosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 67
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 68
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 69
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 70
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d71fe4d219cfc2d4aa646fd805413290",
+          "display_name": "Pulmonoscorpius",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 71
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "283bbe3ba3bc93c4680919d245126853",
+          "display_name": "Megistotherium",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 72
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 25,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d91bc2d858c59349aa848f8c2753a34",
+          "display_name": "Giganotosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 73
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 74
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 75
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 76
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7326345d3aad3874cb2a2b9f812a6589",
+          "display_name": "Centroceratops",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "240f452d22651c441958ca1a7f56f191",
+          "display_name": "Baryothus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 77
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b5807fa4599456f46b5a796b219af064",
+          "display_name": "Smilocephalosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a0dd183293063e34186a7cd6d2e40d6e",
+          "display_name": "Dracoceratops",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 78
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "624a3e694f9a3bc4fb83413691a5f387",
+          "display_name": "Tyrannosaur Buck",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 79
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "ae6a6d54fc45ee74194765c0bf74883f",
+          "display_name": "Spinoceratops",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "fc512bb3dc219544cbe6cfca36e90d22",
+          "display_name": "Woolly Rhino",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 80
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "72d8dd9812549fe439a4eae20023aa15",
+          "display_name": "Tyrannosaurus Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec554f4fe22e3a24db724c73c39ae614",
+          "display_name": "Tiger",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 81
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "72d8dd9812549fe439a4eae20023aa15",
+          "display_name": "Tyrannosaurus Rex",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "436b729c9f9219747b428224aa19bf3b",
+          "display_name": "Wuerhosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "ef42e4fb70d3f5f45a709b8a3a3a699b",
+          "display_name": "Megalosuchus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 82
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 83
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 84
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "436b729c9f9219747b428224aa19bf3b",
+          "display_name": "Wuerhosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 85
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 86
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "0ccb9325667eaf0459daf13abec4f9fd",
+          "display_name": "Suchotator",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 87
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d91bc2d858c59349aa848f8c2753a34",
+          "display_name": "Giganotosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 88
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "b6bdea5de8ae40f47a98be23ea04047e",
+          "display_name": "Megamimus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fcff6d1a19ac42845b514c7b6feb20f8",
+          "display_name": "Becklophosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7326345d3aad3874cb2a2b9f812a6589",
+          "display_name": "Centroceratops",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 89
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "530b86dbedefeeb4cad8e47a2242b380",
+          "display_name": "Titanoboa",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d71fe4d219cfc2d4aa646fd805413290",
+          "display_name": "Pulmonoscorpius",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 90
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 91
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2b88a0f87fd5309418417842511ab488",
+          "display_name": "Pelorosuchus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 92
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 25,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d91bc2d858c59349aa848f8c2753a34",
+          "display_name": "Giganotosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 93
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "29eb2ba9f0a197f47ab3f40338f5bfe9",
+          "display_name": "Ankylocodon",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "479219bb57fbe264da16026914fcc9f2",
+          "display_name": "Kentrosaurus",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 94
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d57e6fc25fe967446a914c8137093875",
+          "display_name": "Angel",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "ae6a6d54fc45ee74194765c0bf74883f",
+          "display_name": "Spinoceratops",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 95
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d91bc2d858c59349aa848f8c2753a34",
+          "display_name": "Giganotosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "3173696858bb97e429a4bcd482906128",
+          "display_name": "Saurolyth",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 96
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "43e3ebca4d814ea46ab736f4b7312893",
+          "display_name": "Red",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec554f4fe22e3a24db724c73c39ae614",
+          "display_name": "Tiger",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 97
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 34,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e74e95b2af8d5bd488d1086ba6a30196",
+          "display_name": "Becklolyth",
+          "enhancement_level": 0,
+          "level": 27,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 31,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 27,
+          "rarity": "Legendary"
+        }
+      ],
+      "rank_band_start": 98
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 29,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 28,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "47e454ecdde3ce3419e5f6b7e60104ae",
+          "display_name": "Brunette",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 99
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f7951a1023951af4d855c93d8807bc38",
+          "display_name": "Gigantspinosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "ec6b641da8e8cf6468bf41c030694bb1",
+          "display_name": "Albertosaurus",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "a1a1798beb90b2440b934e3d31c3eb56",
+          "display_name": "Panthera",
+          "enhancement_level": 0,
+          "level": 35,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 33,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 32,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "2d9989634d9cd934dad79c625ef1511e",
+          "display_name": "Blonde",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "817967fb822d4a647898c56ed72c748a",
+          "display_name": "Dimodactylus",
+          "enhancement_level": 0,
+          "level": 30,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 100
+    }
+  ],
+  "schema_version": "jwa-dashboard.public.v2"
+}
