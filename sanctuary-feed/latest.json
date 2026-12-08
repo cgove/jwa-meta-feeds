@@ -11,7 +11,7 @@
     "sheetOverdueCount": 45,
     "nextExpiryHours": 1.4,
     "rosterDriftCount": 0,
-    "staleMonthlyRotationCount": 21,
+    "staleMonthlyRotationCount": 20,
     "overdueVoteCount": 21,
     "tab22MemberCount": 43
   },
