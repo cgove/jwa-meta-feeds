@@ -11,9 +11,9 @@
     "sheetOverdueCount": 39,
     "nextExpiryHours": 3.7,
     "rosterDriftCount": 4,
-    "staleMonthlyRotationCount": 19,
+    "staleMonthlyRotationCount": 20,
     "overdueVoteCount": 19,
-    "tab22MemberCount": 45
+    "tab22MemberCount": 46
   },
   "mgfSlots": [
     {
