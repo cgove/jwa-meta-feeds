@@ -110,8 +110,8 @@
               "hoursRemaining": 39.1,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "578a315b",
-              "placerAlliance": "VL"
+              "placerAlliance": "VL",
+              "placerKey": "578a315b"
             },
             {
               "displayName": "Arsinoitherium",
@@ -140,8 +140,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "0471b174",
-              "placerAlliance": "WIZ"
+              "placerAlliance": "WIZ",
+              "placerKey": "0471b174"
             }
           ],
           "spots": [
@@ -206,8 +206,8 @@
               "hoursRemaining": 39.1,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "578a315b",
-              "placerAlliance": "VL"
+              "placerAlliance": "VL",
+              "placerKey": "578a315b"
             },
             {
               "displayName": "Megaraptor",
@@ -226,8 +226,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "099be19c",
-              "placerAlliance": "NJ"
+              "placerAlliance": "NJ",
+              "placerKey": "099be19c"
             },
             {
               "displayName": "Oviraptor Gen 2",
@@ -236,8 +236,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "b6c20f68",
-              "placerAlliance": "DS"
+              "placerAlliance": "DS",
+              "placerKey": "b6c20f68"
             },
             {
               "displayName": "Centrosaurus",
@@ -500,8 +500,8 @@
               "hoursRemaining": 39.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "56de7b57",
-              "placerAlliance": "ZERO"
+              "placerAlliance": "ZERO",
+              "placerKey": "56de7b57"
             },
             {
               "displayName": "Fukuisaurus",
@@ -550,8 +550,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "0471b174",
-              "placerAlliance": "WIZ"
+              "placerAlliance": "WIZ",
+              "placerKey": "0471b174"
             }
           ],
           "spots": [
@@ -616,8 +616,8 @@
               "hoursRemaining": 40.1,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "4bd62c3c",
-              "placerAlliance": "DS"
+              "placerAlliance": "DS",
+              "placerKey": "4bd62c3c"
             },
             {
               "displayName": "Ailurarctos",
@@ -636,8 +636,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "b6c20f68",
-              "placerAlliance": "DS"
+              "placerAlliance": "DS",
+              "placerKey": "b6c20f68"
             },
             {
               "displayName": "Animantarx",
@@ -646,8 +646,8 @@
               "hoursRemaining": 40.2,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "aa94d5b9",
-              "placerAlliance": "ITAH"
+              "placerAlliance": "ITAH",
+              "placerKey": "aa94d5b9"
             },
             {
               "displayName": "Giganotosaurus",
@@ -900,8 +900,8 @@
               "hoursRemaining": 40.3,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "f377de2a",
-              "placerAlliance": "TGB"
+              "placerAlliance": "TGB",
+              "placerKey": "f377de2a"
             },
             {
               "displayName": "Coelophysis",
@@ -1056,8 +1056,8 @@
               "hoursRemaining": 41.4,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "ad971a0b",
-              "placerAlliance": "ZERO"
+              "placerAlliance": "ZERO",
+              "placerKey": "ad971a0b"
             },
             {
               "displayName": "Gryposuchus",
@@ -1066,8 +1066,8 @@
               "hoursRemaining": 42,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "d58aaa36",
-              "placerAlliance": "WIZ"
+              "placerAlliance": "WIZ",
+              "placerKey": "d58aaa36"
             },
             {
               "displayName": "Gryposuchus",
@@ -1076,8 +1076,8 @@
               "hoursRemaining": 42.8,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "feaa8363",
-              "placerAlliance": "WAO"
+              "placerAlliance": "WAO",
+              "placerKey": "feaa8363"
             },
             {
               "displayName": "Leucistic Baryonyx",
