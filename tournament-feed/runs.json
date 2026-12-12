@@ -12,5 +12,26 @@
     "captured_at": "2026-12-11T22:33:17.446Z",
     "label": "[Tournament] Tournament 753 (Beginner League)",
     "ladder": "beginner"
+  },
+  {
+    "snapshot_folder": "2026-12-12T00-00-53.936Z-tournament-753-beginner",
+    "leaderboard_id": "753",
+    "captured_at": "2026-12-12T00:00:53.936Z",
+    "label": "[Tournament] Tournament 753 (Beginner League)",
+    "ladder": "beginner"
+  },
+  {
+    "snapshot_folder": "2026-12-12T00-20-27.331Z-tournament-753-beginner",
+    "leaderboard_id": "753",
+    "captured_at": "2026-12-12T00:20:27.331Z",
+    "label": "[Tournament] Tournament 753 (Beginner League)",
+    "ladder": "beginner"
+  },
+  {
+    "snapshot_folder": "2026-12-12T17-15-32.053Z-tournament-753-worldchampions",
+    "leaderboard_id": "753",
+    "captured_at": "2026-12-12T17:15:32.053Z",
+    "label": "[Tournament] Tournament 753 (Jurassic Masters)",
+    "ladder": "worldchampions"
   }
 ]
