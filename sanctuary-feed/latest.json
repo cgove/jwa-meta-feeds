@@ -1,28 +1,60 @@
 {
   "schemaVersion": "jwa-sanctuary-feed.v1",
-  "capturedAt": "2026-12-15T11:15:37.977Z",
+  "capturedAt": "2026-12-15T15:16:43.807Z",
   "summary": {
-    "sanctuaryCount": 2,
-    "occupiedSlots": 44,
-    "totalSlots": 48,
-    "mgfSlotsActive": 1,
-    "mgfSlotsTotal": 2,
-    "rogueCount": 7,
-    "sheetOverdueCount": 0,
-    "nextExpiryHours": 4,
+    "sanctuaryCount": 4,
+    "occupiedSlots": 94,
+    "totalSlots": 96,
+    "mgfSlotsActive": 2,
+    "mgfSlotsTotal": 4,
+    "rogueCount": 40,
+    "sheetOverdueCount": 8,
+    "nextExpiryHours": 0,
     "rosterDriftCount": 0,
     "staleMonthlyRotationCount": 14,
-    "overdueVoteCount": 27,
+    "overdueVoteCount": 31,
     "tab22MemberCount": 43
   },
   "mgfSlots": [
+    {
+      "sanctuaryCode": "S1",
+      "sheetRow": 6,
+      "enclosure": 1,
+      "slotLabel": "1d",
+      "plannedCreature": "Guidraco",
+      "nextLayoutCreature": "Guidraco",
+      "sheetChecked": true,
+      "sheetOverdue": false,
+      "sheetOutOfSync": false,
+      "liveMatched": true,
+      "liveCreature": "Guidraco",
+      "livePlacedAt": "2026-12-15T15:11:28.000Z",
+      "liveExpiresAt": "2026-12-17T15:11:28.000Z",
+      "hoursRemaining": 47.9
+    },
+    {
+      "sanctuaryCode": "S2",
+      "sheetRow": 34,
+      "enclosure": 1,
+      "slotLabel": "1c",
+      "plannedCreature": "Shantungosaurus",
+      "nextLayoutCreature": "Shantungosaurus",
+      "sheetChecked": true,
+      "sheetOverdue": false,
+      "sheetOutOfSync": false,
+      "liveMatched": true,
+      "liveCreature": "Shantungosaurus",
+      "livePlacedAt": "2026-12-15T15:12:44.000Z",
+      "liveExpiresAt": "2026-12-17T15:12:44.000Z",
+      "hoursRemaining": 47.9
+    },
     {
       "sanctuaryCode": "S3",
       "sheetRow": 75,
       "enclosure": 2,
       "slotLabel": "12",
       "plannedCreature": "Stygimoloch",
-      "nextLayoutCreature": "Gryposuchus",
+      "nextLayoutCreature": "Aquilops",
       "sheetChecked": true,
       "sheetOverdue": false,
       "sheetOutOfSync": false,
@@ -34,74 +66,852 @@
       "enclosure": 2,
       "slotLabel": "12",
       "plannedCreature": "Gryposuchus",
-      "nextLayoutCreature": "Ailurarctos",
+      "nextLayoutCreature": "Gryposuchus",
       "sheetChecked": true,
       "sheetOverdue": false,
       "sheetOutOfSync": false,
-      "liveMatched": true,
-      "liveCreature": "Titanosaurus",
-      "livePlacedAt": "2026-12-13T19:53:54.000Z",
-      "liveExpiresAt": "2026-12-15T19:53:54.000Z",
-      "hoursRemaining": 8.6
+      "liveMatched": false
     }
   ],
   "sanctuaries": [
     {
-      "sanctuaryCode": "S3",
-      "resetsAt": "2026-12-27T15:15:37.000Z",
-      "resetHoursRemaining": 292,
-      "shareExpiresAt": "2026-12-16T20:00:23.511Z",
-      "shareHoursRemaining": 32.7,
-      "occupiedSlots": 22,
+      "sanctuaryCode": "S1",
+      "resetsAt": "2026-12-27T15:06:01.000Z",
+      "resetHoursRemaining": 287.8,
+      "shareExpiresAt": "2026-12-18T15:11:28.438Z",
+      "shareHoursRemaining": 71.9,
+      "occupiedSlots": 24,
       "totalSlots": 24,
-      "sheetOverdueCount": 0,
-      "rogueCount": 5,
+      "sheetOverdueCount": 2,
+      "rogueCount": 16,
       "enclosures": [
         {
           "enclosure": 1,
           "occupied": 8,
           "creatures": [
             {
-              "displayName": "Giganotosaurus",
-              "level": 35,
-              "expiresAt": "2026-12-15T15:15:37.000Z",
-              "hoursRemaining": 4,
+              "displayName": "Panthera",
+              "level": 34,
+              "expiresAt": "2026-12-15T15:18:40.000Z",
+              "hoursRemaining": 0,
               "isMgfPlaced": false,
-              "isRogue": false,
-              "placerKey": "829bb795"
+              "isRogue": true,
+              "placerKey": "2b2a53d7"
             },
             {
-              "displayName": "Animantarx",
-              "level": 35,
-              "expiresAt": "2026-12-15T15:15:47.000Z",
-              "hoursRemaining": 4,
+              "displayName": "Guidraco",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:06:15.000Z",
+              "hoursRemaining": 47.8,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "5463d391"
+              "placerAlliance": "TLDH",
+              "placerKey": "c911e4a3"
             },
             {
-              "displayName": "Protoceratops",
-              "level": 35,
-              "expiresAt": "2026-12-15T15:16:18.000Z",
-              "hoursRemaining": 4,
+              "displayName": "Guidraco",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:08:22.000Z",
+              "hoursRemaining": 47.9,
               "isMgfPlaced": false,
               "isRogue": false,
-              "placerKey": "5463d391"
+              "placerAlliance": "TGB",
+              "placerKey": "10631f2a"
             },
             {
-              "displayName": "Crichtonsaurus",
-              "level": 33,
-              "expiresAt": "2026-12-15T15:17:02.000Z",
-              "hoursRemaining": 4,
+              "displayName": "Guidraco",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:09:38.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "JP",
+              "placerKey": "10b56771"
+            },
+            {
+              "displayName": "Guidraco",
+              "level": 11,
+              "expiresAt": "2026-12-17T15:11:28.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": true,
+              "isRogue": false,
+              "placerAlliance": "MGF",
+              "placerKey": "1f67dc80"
+            },
+            {
+              "displayName": "Alioramus",
+              "level": 20,
+              "expiresAt": "2026-12-17T15:13:46.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TLDH",
+              "placerKey": "c911e4a3"
+            },
+            {
+              "displayName": "Alioramus",
+              "level": 11,
+              "expiresAt": "2026-12-17T15:15:08.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TGB",
+              "placerKey": "10631f2a"
+            },
+            {
+              "displayName": "Nanotyrannus",
+              "level": 7,
+              "expiresAt": "2026-12-17T15:16:04.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": true,
+              "isRogue": false,
+              "placerAlliance": "MGF",
+              "placerKey": "1f67dc80"
+            }
+          ],
+          "spots": [
+            {
+              "label": "1a",
+              "team": "TLDH",
+              "plannedCreature": "Guidraco",
+              "creatureIndex": 1
+            },
+            {
+              "label": "1b",
+              "team": "TGB",
+              "plannedCreature": "Guidraco",
+              "creatureIndex": 2
+            },
+            {
+              "label": "1c",
+              "team": "JP",
+              "plannedCreature": "Guidraco",
+              "creatureIndex": 3
+            },
+            {
+              "label": "1d",
+              "team": "MGF",
+              "plannedCreature": "Guidraco",
+              "creatureIndex": 4
+            },
+            {
+              "label": "2",
+              "team": "VL",
+              "plannedCreature": "Alioramus",
+              "creatureIndex": 5
+            },
+            {
+              "label": "3",
+              "team": "DM",
+              "plannedCreature": "Alioramus",
+              "creatureIndex": 6
+            },
+            {
+              "label": "4",
+              "team": "WIZ",
+              "plannedCreature": "Nanotyrannus",
+              "creatureIndex": 7
+            },
+            {
+              "label": "5",
+              "team": "FM2",
+              "plannedCreature": "Nanotyrannus",
+              "creatureIndex": 0
+            }
+          ]
+        },
+        {
+          "enclosure": 2,
+          "occupied": 8,
+          "creatures": [
+            {
+              "displayName": "Titanosaurus",
+              "level": 29,
+              "expiresAt": "2026-12-15T15:23:52.000Z",
+              "hoursRemaining": 0.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "4c003ecb"
+            },
+            {
+              "displayName": "Sonorasaurus",
+              "level": 31,
+              "expiresAt": "2026-12-15T15:27:30.000Z",
+              "hoursRemaining": 0.2,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "4c003ecb"
+            },
+            {
+              "displayName": "Preondactylus",
+              "level": 29,
+              "expiresAt": "2026-12-15T15:34:44.000Z",
+              "hoursRemaining": 0.3,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "4c003ecb"
+            },
+            {
+              "displayName": "Sphaerotholus",
+              "level": 35,
+              "expiresAt": "2026-12-15T15:49:18.000Z",
+              "hoursRemaining": 0.5,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "c2901e29"
+            },
+            {
+              "displayName": "Brunette",
+              "level": 35,
+              "expiresAt": "2026-12-15T16:30:22.000Z",
+              "hoursRemaining": 1.2,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "DS",
+              "placerKey": "a794067a"
+            },
+            {
+              "displayName": "Sinraptor",
+              "level": 27,
+              "expiresAt": "2026-12-15T17:40:49.000Z",
+              "hoursRemaining": 2.4,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "TLDH",
+              "placerKey": "c911e4a3"
+            },
+            {
+              "displayName": "Deinosuchus",
+              "level": 35,
+              "expiresAt": "2026-12-15T20:06:25.000Z",
+              "hoursRemaining": 4.8,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "TGB",
+              "placerKey": "10631f2a"
+            },
+            {
+              "displayName": "Alioramus",
+              "level": 21,
+              "expiresAt": "2026-12-15T22:28:33.000Z",
+              "hoursRemaining": 7.2,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "56de7b57"
+            }
+          ],
+          "spots": [
+            {
+              "label": "6",
+              "team": "DS",
+              "plannedCreature": "Brunette",
+              "creatureIndex": 4
+            },
+            {
+              "label": "7",
+              "team": "CK",
+              "plannedCreature": "Brunette",
+              "creatureIndex": 0
+            },
+            {
+              "label": "8",
+              "team": "NJ",
+              "plannedCreature": "Gigantspinosaurus",
+              "creatureIndex": 1
+            },
+            {
+              "label": "9",
+              "team": "JV",
+              "plannedCreature": "Gigantspinosaurus",
+              "creatureIndex": 2
+            },
+            {
+              "label": "10",
+              "team": "SEV",
+              "plannedCreature": "Megaraptor",
+              "creatureIndex": 3
+            },
+            {
+              "label": "11",
+              "team": "BG",
+              "plannedCreature": "Megaraptor",
+              "creatureIndex": 5
+            },
+            {
+              "label": "12",
+              "team": "PG",
+              "plannedCreature": "Oviraptor Gen 2",
+              "creatureIndex": 6
+            },
+            {
+              "label": "13",
+              "team": "FM2",
+              "plannedCreature": "Oviraptor Gen 2",
+              "creatureIndex": 7
+            }
+          ]
+        },
+        {
+          "enclosure": 3,
+          "occupied": 8,
+          "creatures": [
+            {
+              "displayName": "Brachiosaurus",
+              "level": 30,
+              "expiresAt": "2026-12-16T03:44:58.000Z",
+              "hoursRemaining": 12.5,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "JP",
+              "placerKey": "10b56771"
+            },
+            {
+              "displayName": "Herrerasaurus",
+              "level": 27,
+              "expiresAt": "2026-12-16T07:11:51.000Z",
+              "hoursRemaining": 15.9,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "58b34aad"
+            },
+            {
+              "displayName": "Arctodus",
+              "level": 35,
+              "expiresAt": "2026-12-16T11:16:00.000Z",
+              "hoursRemaining": 20,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "5463d391"
             },
             {
+              "displayName": "Toro",
+              "level": 25,
+              "expiresAt": "2026-12-16T15:25:43.000Z",
+              "hoursRemaining": 24.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "a150eaab"
+            },
+            {
+              "displayName": "Aquilops",
+              "level": 34,
+              "expiresAt": "2026-12-16T18:26:21.000Z",
+              "hoursRemaining": 27.2,
+              "isMgfPlaced": true,
+              "isRogue": true,
+              "placerAlliance": "MGF",
+              "placerKey": "1f67dc80"
+            },
+            {
+              "displayName": "Centrosaurus",
+              "level": 33,
+              "expiresAt": "2026-12-17T00:06:18.000Z",
+              "hoursRemaining": 32.8,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "65f79536"
+            },
+            {
+              "displayName": "Guidraco",
+              "level": 11,
+              "expiresAt": "2026-12-17T11:21:19.000Z",
+              "hoursRemaining": 44.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "65f79536"
+            },
+            {
+              "displayName": "Peloroplites",
+              "level": 11,
+              "expiresAt": "2026-12-17T11:23:50.000Z",
+              "hoursRemaining": 44.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "DS",
+              "placerKey": "a794067a"
+            }
+          ],
+          "spots": [
+            {
+              "label": "14",
+              "team": "TWISE",
+              "plannedCreature": "Ailurarctos",
+              "creatureIndex": 0
+            },
+            {
+              "label": "15",
+              "team": "GDH",
+              "plannedCreature": "Ailurarctos",
+              "creatureIndex": 1
+            },
+            {
+              "label": "16",
+              "team": "TH2",
+              "plannedCreature": "Sinraptor",
+              "creatureIndex": 2
+            },
+            {
+              "label": "17",
+              "team": "TLDH",
+              "plannedCreature": "Sinraptor",
+              "creatureIndex": 3
+            },
+            {
+              "label": "18",
+              "team": "DOF",
+              "plannedCreature": "Skorpiovenator",
+              "creatureIndex": 4
+            },
+            {
+              "label": "19",
+              "team": "CK",
+              "plannedCreature": "Saurornitholestes",
+              "creatureIndex": 5
+            },
+            {
+              "label": "20",
+              "team": "PWE",
+              "plannedCreature": "Skorpiovenator",
+              "creatureIndex": 6
+            },
+            {
+              "label": "20",
+              "team": "ITAH",
+              "plannedCreature": "Saurornitholestes",
+              "creatureIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sanctuaryCode": "S2",
+      "resetsAt": "2026-12-27T15:08:40.000Z",
+      "resetHoursRemaining": 287.9,
+      "shareExpiresAt": "2026-12-18T15:12:44.424Z",
+      "shareHoursRemaining": 71.9,
+      "occupiedSlots": 24,
+      "totalSlots": 24,
+      "sheetOverdueCount": 0,
+      "rogueCount": 18,
+      "enclosures": [
+        {
+          "enclosure": 1,
+          "occupied": 8,
+          "creatures": [
+            {
+              "displayName": "Tiger",
+              "level": 30,
+              "expiresAt": "2026-12-15T15:20:13.000Z",
+              "hoursRemaining": 0.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "57b7de35"
+            },
+            {
+              "displayName": "Fukuisaurus",
+              "level": 30,
+              "expiresAt": "2026-12-15T15:34:08.000Z",
+              "hoursRemaining": 0.3,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "57b7de35"
+            },
+            {
+              "displayName": "Shantungosaurus",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:09:18.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TLDH",
+              "placerKey": "75e773eb"
+            },
+            {
+              "displayName": "Shantungosaurus",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:10:40.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TGB",
+              "placerKey": "580c4d95"
+            },
+            {
+              "displayName": "Shantungosaurus",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:12:44.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": true,
+              "isRogue": false,
+              "placerAlliance": "MGF",
+              "placerKey": "b4ca475b"
+            },
+            {
+              "displayName": "Shantungosaurus",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:14:27.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "JP",
+              "placerKey": "f4f2205e"
+            },
+            {
+              "displayName": "Herrerasaurus",
+              "level": 20,
+              "expiresAt": "2026-12-17T15:15:17.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TLDH",
+              "placerKey": "75e773eb"
+            },
+            {
+              "displayName": "Herrerasaurus",
+              "level": 18,
+              "expiresAt": "2026-12-17T15:15:51.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "TGB",
+              "placerKey": "580c4d95"
+            }
+          ],
+          "spots": [
+            {
+              "label": "1a",
+              "team": "TLDH",
+              "plannedCreature": "Shantungosaurus",
+              "creatureIndex": 2
+            },
+            {
+              "label": "1b",
+              "team": "TGB",
+              "plannedCreature": "Shantungosaurus",
+              "creatureIndex": 3
+            },
+            {
+              "label": "1c",
+              "team": "MGF",
+              "plannedCreature": "Shantungosaurus",
+              "creatureIndex": 4
+            },
+            {
+              "label": "1d",
+              "team": "JP",
+              "plannedCreature": "Shantungosaurus",
+              "creatureIndex": 5
+            },
+            {
+              "label": "2",
+              "team": "VL",
+              "plannedCreature": "Herrerasaurus",
+              "creatureIndex": 6
+            },
+            {
+              "label": "3",
+              "team": "DM",
+              "plannedCreature": "Herrerasaurus",
+              "creatureIndex": 7
+            },
+            {
+              "label": "4",
+              "team": "WIZ",
+              "plannedCreature": "Nothronychus",
+              "creatureIndex": 0
+            },
+            {
+              "label": "5",
+              "team": "FM2",
+              "plannedCreature": "Nothronychus",
+              "creatureIndex": 1
+            }
+          ]
+        },
+        {
+          "enclosure": 2,
+          "occupied": 8,
+          "creatures": [
+            {
+              "displayName": "Gigantspinosaurus",
+              "level": 32,
+              "expiresAt": "2026-12-15T15:18:21.000Z",
+              "hoursRemaining": 0,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "TLDH",
+              "placerKey": "75e773eb"
+            },
+            {
+              "displayName": "Dilophosaurus",
+              "level": 35,
+              "expiresAt": "2026-12-15T15:42:14.000Z",
+              "hoursRemaining": 0.4,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "c2901e29"
+            },
+            {
+              "displayName": "Rajasaurus",
+              "level": 28,
+              "expiresAt": "2026-12-15T16:16:05.000Z",
+              "hoursRemaining": 1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "7da328b6"
+            },
+            {
+              "displayName": "Shantungosaurus",
+              "level": 29,
+              "expiresAt": "2026-12-15T16:39:47.000Z",
+              "hoursRemaining": 1.4,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "58b34aad"
+            },
+            {
+              "displayName": "Coelophysis",
+              "level": 27,
+              "expiresAt": "2026-12-15T17:01:45.000Z",
+              "hoursRemaining": 1.8,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "56de7b57"
+            },
+            {
+              "displayName": "Albertosaurus",
+              "level": 27,
+              "expiresAt": "2026-12-15T17:48:29.000Z",
+              "hoursRemaining": 2.5,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "TGB",
+              "placerKey": "580c4d95"
+            },
+            {
+              "displayName": "Tapejara",
+              "level": 35,
+              "expiresAt": "2026-12-15T20:06:02.000Z",
+              "hoursRemaining": 4.8,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "DS",
+              "placerKey": "a794067a"
+            },
+            {
+              "displayName": "Blonde",
+              "level": 34,
+              "expiresAt": "2026-12-15T22:34:14.000Z",
+              "hoursRemaining": 7.3,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "c2901e29"
+            }
+          ],
+          "spots": [
+            {
+              "label": "6",
+              "team": "DS",
+              "plannedCreature": "Animantarx",
+              "creatureIndex": 0
+            },
+            {
+              "label": "7",
+              "team": "CK",
+              "plannedCreature": "Animantarx",
+              "creatureIndex": 1
+            },
+            {
+              "label": "8",
+              "team": "NJ",
+              "plannedCreature": "Brachiosaurus",
+              "creatureIndex": 2
+            },
+            {
+              "label": "9",
+              "team": "JV",
+              "plannedCreature": "Brachiosaurus",
+              "creatureIndex": 3
+            },
+            {
+              "label": "10",
+              "team": "SEV",
+              "plannedCreature": "Sphaerotholus",
+              "creatureIndex": 4
+            },
+            {
+              "label": "11",
+              "team": "BG",
+              "plannedCreature": "Sphaerotholus",
+              "creatureIndex": 5
+            },
+            {
+              "label": "12",
+              "team": "PG",
+              "plannedCreature": "Aquilops",
+              "creatureIndex": 6
+            },
+            {
+              "label": "13",
+              "team": "FM2",
+              "plannedCreature": "Aquilops",
+              "creatureIndex": 7
+            }
+          ]
+        },
+        {
+          "enclosure": 3,
+          "occupied": 8,
+          "creatures": [
+            {
+              "displayName": "Fukuiraptor",
+              "level": 25,
+              "expiresAt": "2026-12-16T03:48:42.000Z",
+              "hoursRemaining": 12.5,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "JP",
+              "placerKey": "f4f2205e"
+            },
+            {
+              "displayName": "Aquilops",
+              "level": 31,
+              "expiresAt": "2026-12-16T07:14:48.000Z",
+              "hoursRemaining": 16,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "58b34aad"
+            },
+            {
+              "displayName": "Leucistic Baryonyx",
+              "level": 30,
+              "expiresAt": "2026-12-16T11:17:51.000Z",
+              "hoursRemaining": 20,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerAlliance": "DS",
+              "placerKey": "a794067a"
+            },
+            {
+              "displayName": "Sinraptor",
+              "level": 28,
+              "expiresAt": "2026-12-16T15:25:05.000Z",
+              "hoursRemaining": 24.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "a150eaab"
+            },
+            {
+              "displayName": "Red",
+              "level": 26,
+              "expiresAt": "2026-12-16T18:16:31.000Z",
+              "hoursRemaining": 27,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "9f5dcbe7"
+            },
+            {
+              "displayName": "Aerotitan",
+              "level": 30,
+              "expiresAt": "2026-12-16T23:50:24.000Z",
+              "hoursRemaining": 32.6,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "65f79536"
+            },
+            {
+              "displayName": "Peloroplites",
+              "level": 11,
+              "expiresAt": "2026-12-17T11:20:58.000Z",
+              "hoursRemaining": 44.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "65f79536"
+            },
+            {
+              "displayName": "Alioramus",
+              "level": 11,
+              "expiresAt": "2026-12-17T11:22:35.000Z",
+              "hoursRemaining": 44.1,
+              "isMgfPlaced": false,
+              "isRogue": true,
+              "placerKey": "c2901e29"
+            }
+          ],
+          "spots": [
+            {
+              "label": "14",
+              "team": "TWISE",
+              "plannedCreature": "Bajadasaurus",
+              "creatureIndex": 0
+            },
+            {
+              "label": "15",
+              "team": "GDH",
+              "plannedCreature": "Bajadasaurus",
+              "creatureIndex": 1
+            },
+            {
+              "label": "16",
+              "team": "TH2",
+              "plannedCreature": "Wuerhosaurus",
+              "creatureIndex": 2
+            },
+            {
+              "label": "17",
+              "team": "TLDH",
+              "plannedCreature": "Wuerhosaurus",
+              "creatureIndex": 3
+            },
+            {
+              "label": "18",
+              "team": "DOF",
+              "plannedCreature": "Amphicyon",
+              "creatureIndex": 4
+            },
+            {
+              "label": "19",
+              "team": "CK",
+              "plannedCreature": "Struthiomimus",
+              "creatureIndex": 5
+            },
+            {
+              "label": "20",
+              "team": "PWE",
+              "plannedCreature": "Amphicyon",
+              "creatureIndex": 6
+            },
+            {
+              "label": "20",
+              "team": "ITAH",
+              "plannedCreature": "Struthiomimus",
+              "creatureIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sanctuaryCode": "S3",
+      "resetsAt": "2026-12-27T15:15:37.000Z",
+      "resetHoursRemaining": 288,
+      "shareExpiresAt": "2026-12-16T20:00:23.511Z",
+      "shareHoursRemaining": 28.7,
+      "occupiedSlots": 22,
+      "totalSlots": 24,
+      "sheetOverdueCount": 6,
+      "rogueCount": 4,
+      "enclosures": [
+        {
+          "enclosure": 1,
+          "occupied": 6,
+          "creatures": [
+            {
               "displayName": "Tenontosaurus",
               "level": 35,
               "expiresAt": "2026-12-15T15:18:05.000Z",
-              "hoursRemaining": 4,
+              "hoursRemaining": 0,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerAlliance": "WAO",
@@ -111,7 +921,7 @@
               "displayName": "Fukuisaurus",
               "level": 34,
               "expiresAt": "2026-12-15T15:19:00.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerAlliance": "WAO",
@@ -121,7 +931,7 @@
               "displayName": "Dire Wolf",
               "level": 32,
               "expiresAt": "2026-12-15T15:20:00.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerAlliance": "WAO",
@@ -131,10 +941,30 @@
               "displayName": "Ampelosaurus",
               "level": 32,
               "expiresAt": "2026-12-15T15:21:29.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "3646ff68"
+            },
+            {
+              "displayName": "Blonde",
+              "level": 25,
+              "expiresAt": "2026-12-17T15:15:46.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "BG",
+              "placerKey": "5281b009"
+            },
+            {
+              "displayName": "Blonde",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:17:33.000Z",
+              "hoursRemaining": 48,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "GDH",
+              "placerKey": "de46ff17"
             }
           ],
           "spots": [
@@ -142,49 +972,47 @@
               "label": "1a",
               "team": "TLDH",
               "plannedCreature": "Blonde",
-              "creatureIndex": 0
+              "creatureIndex": 2
             },
             {
               "label": "1b",
               "team": "BG",
               "plannedCreature": "Blonde",
-              "creatureIndex": 1
+              "creatureIndex": 4
             },
             {
               "label": "1c",
               "team": "GDH",
               "plannedCreature": "Blonde",
-              "creatureIndex": 2
+              "creatureIndex": 5
             },
             {
               "label": "1d",
               "team": "DOF",
-              "plannedCreature": "Blonde",
-              "creatureIndex": 6
+              "plannedCreature": "Blonde"
             },
             {
               "label": "2",
               "team": "NJ",
               "plannedCreature": "Coelophysis",
-              "creatureIndex": 3
+              "creatureIndex": 0
             },
             {
               "label": "3",
               "team": "SEV",
-              "plannedCreature": "Coelophysis",
-              "creatureIndex": 4
+              "plannedCreature": "Coelophysis"
             },
             {
               "label": "4",
               "team": "WAO",
               "plannedCreature": "Fukuisaurus",
-              "creatureIndex": 5
+              "creatureIndex": 1
             },
             {
               "label": "5",
               "team": "TH2",
               "plannedCreature": "Fukuisaurus",
-              "creatureIndex": 7
+              "creatureIndex": 3
             }
           ]
         },
@@ -196,7 +1024,7 @@
               "displayName": "Nanotyrannus",
               "level": 30,
               "expiresAt": "2026-12-15T15:22:43.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "3646ff68"
@@ -205,7 +1033,7 @@
               "displayName": "Saurornitholestes",
               "level": 32,
               "expiresAt": "2026-12-15T15:36:53.000Z",
-              "hoursRemaining": 4.4,
+              "hoursRemaining": 0.3,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "3646ff68"
@@ -214,7 +1042,7 @@
               "displayName": "Guidraco",
               "level": 16,
               "expiresAt": "2026-12-15T16:06:39.000Z",
-              "hoursRemaining": 4.9,
+              "hoursRemaining": 0.8,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "c8a52edc"
@@ -223,7 +1051,7 @@
               "displayName": "Titanosaurus",
               "level": 34,
               "expiresAt": "2026-12-15T16:24:15.000Z",
-              "hoursRemaining": 5.1,
+              "hoursRemaining": 1.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "89afe37a"
@@ -232,7 +1060,7 @@
               "displayName": "Saurornitholestes",
               "level": 24,
               "expiresAt": "2026-12-15T18:06:54.000Z",
-              "hoursRemaining": 6.9,
+              "hoursRemaining": 2.8,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "ad8b12fa"
@@ -241,16 +1069,17 @@
               "displayName": "Gigantspinosaurus",
               "level": 35,
               "expiresAt": "2026-12-15T20:00:23.000Z",
-              "hoursRemaining": 8.7,
+              "hoursRemaining": 4.7,
               "isMgfPlaced": false,
               "isRogue": false,
+              "placerAlliance": "GDH",
               "placerKey": "de46ff17"
             },
             {
               "displayName": "Alioramus",
               "level": 20,
               "expiresAt": "2026-12-15T21:53:55.000Z",
-              "hoursRemaining": 10.6,
+              "hoursRemaining": 6.6,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "d245df19"
@@ -259,7 +1088,7 @@
               "displayName": "Shantungosaurus",
               "level": 15,
               "expiresAt": "2026-12-16T00:59:19.000Z",
-              "hoursRemaining": 13.7,
+              "hoursRemaining": 9.7,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "1eaef361"
@@ -318,13 +1147,13 @@
         },
         {
           "enclosure": 3,
-          "occupied": 6,
+          "occupied": 8,
           "creatures": [
             {
               "displayName": "Blonde",
               "level": 33,
               "expiresAt": "2026-12-16T04:41:40.000Z",
-              "hoursRemaining": 17.4,
+              "hoursRemaining": 13.4,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "578a315b"
@@ -333,7 +1162,7 @@
               "displayName": "Thylacosmilus",
               "level": 35,
               "expiresAt": "2026-12-16T07:28:19.000Z",
-              "hoursRemaining": 20.2,
+              "hoursRemaining": 16.2,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "89afe37a"
@@ -342,7 +1171,7 @@
               "displayName": "Ankylosaurus",
               "level": 30,
               "expiresAt": "2026-12-16T14:02:36.000Z",
-              "hoursRemaining": 26.8,
+              "hoursRemaining": 22.8,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "829bb795"
@@ -351,7 +1180,7 @@
               "displayName": "Peloroplites",
               "level": 15,
               "expiresAt": "2026-12-16T16:46:52.000Z",
-              "hoursRemaining": 29.5,
+              "hoursRemaining": 25.5,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "0471b174"
@@ -360,7 +1189,7 @@
               "displayName": "Sinraptor",
               "level": 21,
               "expiresAt": "2026-12-16T19:38:23.000Z",
-              "hoursRemaining": 32.4,
+              "hoursRemaining": 28.4,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "41b21772"
@@ -369,11 +1198,31 @@
               "displayName": "Baryonyx Gen 2",
               "level": 22,
               "expiresAt": "2026-12-17T01:58:50.000Z",
-              "hoursRemaining": 38.7,
+              "hoursRemaining": 34.7,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerAlliance": "CK",
               "placerKey": "e3295e08"
+            },
+            {
+              "displayName": "Baryonyx Gen 2",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:10:05.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "DM",
+              "placerKey": "671c8747"
+            },
+            {
+              "displayName": "Blue",
+              "level": 15,
+              "expiresAt": "2026-12-17T15:10:16.000Z",
+              "hoursRemaining": 47.9,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "DM",
+              "placerKey": "671c8747"
             }
           ],
           "spots": [
@@ -405,7 +1254,7 @@
               "label": "18",
               "team": "DS",
               "plannedCreature": "Blue",
-              "creatureIndex": 4
+              "creatureIndex": 7
             },
             {
               "label": "19",
@@ -416,12 +1265,14 @@
             {
               "label": "20",
               "team": "DM",
-              "plannedCreature": "Blue"
+              "plannedCreature": "Blue",
+              "creatureIndex": 4
             },
             {
               "label": "20",
               "team": "DM",
-              "plannedCreature": "Baryonyx Gen 2"
+              "plannedCreature": "Baryonyx Gen 2",
+              "creatureIndex": 6
             }
           ]
         }
@@ -430,10 +1281,10 @@
     {
       "sanctuaryCode": "S4",
       "resetsAt": "2026-12-27T15:21:54.000Z",
-      "resetHoursRemaining": 292.1,
+      "resetHoursRemaining": 288.1,
       "shareExpiresAt": "2026-12-16T19:53:54.613Z",
-      "shareHoursRemaining": 32.6,
-      "occupiedSlots": 22,
+      "shareHoursRemaining": 28.6,
+      "occupiedSlots": 24,
       "totalSlots": 24,
       "sheetOverdueCount": 0,
       "rogueCount": 2,
@@ -446,7 +1297,7 @@
               "displayName": "Deinosuchus",
               "level": 35,
               "expiresAt": "2026-12-15T15:21:54.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "dd552a5a"
@@ -455,7 +1306,7 @@
               "displayName": "Shantungosaurus",
               "level": 34,
               "expiresAt": "2026-12-15T15:24:08.000Z",
-              "hoursRemaining": 4.1,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "dd552a5a"
@@ -464,7 +1315,7 @@
               "displayName": "Megaraptor",
               "level": 35,
               "expiresAt": "2026-12-15T15:24:54.000Z",
-              "hoursRemaining": 4.2,
+              "hoursRemaining": 0.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "dd552a5a"
@@ -473,7 +1324,7 @@
               "displayName": "Brunette",
               "level": 35,
               "expiresAt": "2026-12-15T15:26:08.000Z",
-              "hoursRemaining": 4.2,
+              "hoursRemaining": 0.2,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "dd552a5a"
@@ -482,7 +1333,7 @@
               "displayName": "Alioramus",
               "level": 25,
               "expiresAt": "2026-12-15T15:27:23.000Z",
-              "hoursRemaining": 4.2,
+              "hoursRemaining": 0.2,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "b23e3a8e"
@@ -491,7 +1342,7 @@
               "displayName": "Gigantspinosaurus",
               "level": 35,
               "expiresAt": "2026-12-15T15:28:10.000Z",
-              "hoursRemaining": 4.2,
+              "hoursRemaining": 0.2,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "b23e3a8e"
@@ -500,7 +1351,7 @@
               "displayName": "Coelophysis",
               "level": 29,
               "expiresAt": "2026-12-15T15:29:43.000Z",
-              "hoursRemaining": 4.2,
+              "hoursRemaining": 0.2,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "b23e3a8e"
@@ -509,7 +1360,7 @@
               "displayName": "Herrerasaurus",
               "level": 30,
               "expiresAt": "2026-12-15T15:31:46.000Z",
-              "hoursRemaining": 4.3,
+              "hoursRemaining": 0.3,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "b23e3a8e"
@@ -574,7 +1425,7 @@
               "displayName": "Arctodus",
               "level": 31,
               "expiresAt": "2026-12-15T15:34:48.000Z",
-              "hoursRemaining": 4.3,
+              "hoursRemaining": 0.3,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "68f60f88"
@@ -583,7 +1434,7 @@
               "displayName": "Blonde",
               "level": 30,
               "expiresAt": "2026-12-15T15:38:56.000Z",
-              "hoursRemaining": 4.4,
+              "hoursRemaining": 0.4,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "68f60f88"
@@ -592,7 +1443,7 @@
               "displayName": "Nothronychus",
               "level": 29,
               "expiresAt": "2026-12-15T15:56:28.000Z",
-              "hoursRemaining": 4.7,
+              "hoursRemaining": 0.7,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "c8fca5d4"
@@ -601,7 +1452,7 @@
               "displayName": "Arsinoitherium",
               "level": 28,
               "expiresAt": "2026-12-15T16:17:25.000Z",
-              "hoursRemaining": 5,
+              "hoursRemaining": 1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "68f60f88"
@@ -610,7 +1461,7 @@
               "displayName": "Fukuisaurus",
               "level": 20,
               "expiresAt": "2026-12-15T18:06:11.000Z",
-              "hoursRemaining": 6.8,
+              "hoursRemaining": 2.8,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "feaa8363"
@@ -619,17 +1470,16 @@
               "displayName": "Titanosaurus",
               "level": 35,
               "expiresAt": "2026-12-15T19:53:54.000Z",
-              "hoursRemaining": 8.6,
-              "isMgfPlaced": true,
+              "hoursRemaining": 4.6,
+              "isMgfPlaced": false,
               "isRogue": false,
-              "placerAlliance": "MGF",
               "placerKey": "21c38dc5"
             },
             {
               "displayName": "Giganotosaurus",
               "level": 29,
               "expiresAt": "2026-12-15T21:52:51.000Z",
-              "hoursRemaining": 10.6,
+              "hoursRemaining": 6.6,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "5e519b42"
@@ -638,7 +1488,7 @@
               "displayName": "Peloroplites",
               "level": 21,
               "expiresAt": "2026-12-16T00:51:49.000Z",
-              "hoursRemaining": 13.6,
+              "hoursRemaining": 9.6,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "068678a4"
@@ -679,31 +1529,31 @@
               "label": "11",
               "team": "JP",
               "plannedCreature": "Arctops",
-              "creatureIndex": 6
+              "creatureIndex": 5
             },
             {
               "label": "12",
               "team": "MGF",
               "plannedCreature": "Gryposuchus",
-              "creatureIndex": 5
+              "creatureIndex": 7
             },
             {
               "label": "13",
               "team": "FM2",
               "plannedCreature": "Gryposuchus",
-              "creatureIndex": 7
+              "creatureIndex": 6
             }
           ]
         },
         {
           "enclosure": 3,
-          "occupied": 6,
+          "occupied": 8,
           "creatures": [
             {
               "displayName": "Guidraco",
               "level": 23,
               "expiresAt": "2026-12-16T03:42:37.000Z",
-              "hoursRemaining": 16.4,
+              "hoursRemaining": 12.4,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "68f60f88"
@@ -712,7 +1562,7 @@
               "displayName": "Tiger",
               "level": 35,
               "expiresAt": "2026-12-16T07:24:12.000Z",
-              "hoursRemaining": 20.1,
+              "hoursRemaining": 16.1,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "89afe37a"
@@ -721,7 +1571,7 @@
               "displayName": "Bumpy",
               "level": 30,
               "expiresAt": "2026-12-16T14:02:59.000Z",
-              "hoursRemaining": 26.8,
+              "hoursRemaining": 22.8,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "829bb795"
@@ -730,7 +1580,7 @@
               "displayName": "Animantarx",
               "level": 15,
               "expiresAt": "2026-12-16T16:47:21.000Z",
-              "hoursRemaining": 29.5,
+              "hoursRemaining": 25.5,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerKey": "0471b174"
@@ -739,7 +1589,7 @@
               "displayName": "Brachiosaurus",
               "level": 20,
               "expiresAt": "2026-12-16T19:26:03.000Z",
-              "hoursRemaining": 32.2,
+              "hoursRemaining": 28.2,
               "isMgfPlaced": false,
               "isRogue": true,
               "placerKey": "aa94d5b9"
@@ -748,11 +1598,31 @@
               "displayName": "Darwinopterus",
               "level": 20,
               "expiresAt": "2026-12-17T01:44:35.000Z",
-              "hoursRemaining": 38.5,
+              "hoursRemaining": 34.5,
               "isMgfPlaced": false,
               "isRogue": false,
               "placerAlliance": "CK",
               "placerKey": "e3295e08"
+            },
+            {
+              "displayName": "Darwinopterus",
+              "level": 20,
+              "expiresAt": "2026-12-17T14:57:04.000Z",
+              "hoursRemaining": 47.7,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "DM",
+              "placerKey": "671c8747"
+            },
+            {
+              "displayName": "Preondactylus",
+              "level": 15,
+              "expiresAt": "2026-12-17T14:57:38.000Z",
+              "hoursRemaining": 47.7,
+              "isMgfPlaced": false,
+              "isRogue": false,
+              "placerAlliance": "DM",
+              "placerKey": "671c8747"
             }
           ],
           "spots": [
@@ -784,7 +1654,7 @@
               "label": "18",
               "team": "DS",
               "plannedCreature": "Preondactylus",
-              "creatureIndex": 4
+              "creatureIndex": 7
             },
             {
               "label": "19",
@@ -795,12 +1665,14 @@
             {
               "label": "20",
               "team": "DM",
-              "plannedCreature": "Preondactylus"
+              "plannedCreature": "Preondactylus",
+              "creatureIndex": 4
             },
             {
               "label": "20",
               "team": "DM",
-              "plannedCreature": "Darwinopterus"
+              "plannedCreature": "Darwinopterus",
+              "creatureIndex": 6
             }
           ]
         }
@@ -809,18 +1681,465 @@
   ],
   "rogues": [
     {
-      "sanctuaryCode": "S3",
+      "sanctuaryCode": "S1",
       "enclosure": 1,
-      "displayName": "Crichtonsaurus",
-      "placedAt": "2026-12-13T15:17:02.000Z",
-      "expiresAt": "2026-12-15T15:17:02.000Z",
+      "displayName": "Panthera",
+      "placedAt": "2026-12-13T15:18:40.000Z",
+      "expiresAt": "2026-12-15T15:18:40.000Z",
+      "placerKey": "2b2a53d7",
+      "blockedSpot": {
+        "team": "FM2",
+        "label": "5",
+        "plannedCreature": "Nanotyrannus"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Titanosaurus",
+      "placedAt": "2026-12-13T15:23:52.000Z",
+      "expiresAt": "2026-12-15T15:23:52.000Z",
+      "placerKey": "4c003ecb",
+      "blockedSpot": {
+        "team": "CK",
+        "label": "7",
+        "plannedCreature": "Brunette"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sonorasaurus",
+      "placedAt": "2026-12-13T15:27:30.000Z",
+      "expiresAt": "2026-12-15T15:27:30.000Z",
+      "placerKey": "4c003ecb",
+      "blockedSpot": {
+        "team": "NJ",
+        "label": "8",
+        "plannedCreature": "Gigantspinosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Preondactylus",
+      "placedAt": "2026-12-13T15:34:44.000Z",
+      "expiresAt": "2026-12-15T15:34:44.000Z",
+      "placerKey": "4c003ecb",
+      "blockedSpot": {
+        "team": "JV",
+        "label": "9",
+        "plannedCreature": "Gigantspinosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sphaerotholus",
+      "placedAt": "2026-12-13T15:49:18.000Z",
+      "expiresAt": "2026-12-15T15:49:18.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853",
+      "blockedSpot": {
+        "team": "SEV",
+        "label": "10",
+        "plannedCreature": "Megaraptor"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sinraptor",
+      "placedAt": "2026-12-13T17:40:49.000Z",
+      "expiresAt": "2026-12-15T17:40:49.000Z",
+      "placerAlliance": "TLDH",
+      "placerKey": "c911e4a3",
+      "blockedSpot": {
+        "team": "BG",
+        "label": "11",
+        "plannedCreature": "Megaraptor"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Deinosuchus",
+      "placedAt": "2026-12-13T20:06:25.000Z",
+      "expiresAt": "2026-12-15T20:06:25.000Z",
+      "placerAlliance": "TGB",
+      "placerKey": "10631f2a",
+      "blockedSpot": {
+        "team": "PG",
+        "label": "12",
+        "plannedCreature": "Oviraptor Gen 2"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Alioramus",
+      "placedAt": "2026-12-13T22:28:33.000Z",
+      "expiresAt": "2026-12-15T22:28:33.000Z",
+      "placerKey": "56de7b57",
+      "blockedSpot": {
+        "team": "FM2",
+        "label": "13",
+        "plannedCreature": "Oviraptor Gen 2"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Brachiosaurus",
+      "placedAt": "2026-12-14T03:44:58.000Z",
+      "expiresAt": "2026-12-16T03:44:58.000Z",
+      "placerAlliance": "JP",
+      "placerKey": "10b56771",
+      "blockedSpot": {
+        "team": "TWISE",
+        "label": "14",
+        "plannedCreature": "Ailurarctos"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Herrerasaurus",
+      "placedAt": "2026-12-14T07:11:51.000Z",
+      "expiresAt": "2026-12-16T07:11:51.000Z",
+      "placerKey": "58b34aad",
+      "blockedSpot": {
+        "team": "GDH",
+        "label": "15",
+        "plannedCreature": "Ailurarctos"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Arctodus",
+      "placedAt": "2026-12-14T11:16:00.000Z",
+      "expiresAt": "2026-12-16T11:16:00.000Z",
       "placerKey": "5463d391",
       "placerName": "Ozeromed",
       "placerGamerId": "Ozeromed#7985",
       "blockedSpot": {
+        "team": "TH2",
+        "label": "16",
+        "plannedCreature": "Sinraptor"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Toro",
+      "placedAt": "2026-12-14T15:25:43.000Z",
+      "expiresAt": "2026-12-16T15:25:43.000Z",
+      "placerKey": "a150eaab",
+      "blockedSpot": {
+        "team": "TLDH",
+        "label": "17",
+        "plannedCreature": "Sinraptor"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Aquilops",
+      "placedAt": "2026-12-14T18:26:21.000Z",
+      "expiresAt": "2026-12-16T18:26:21.000Z",
+      "placerAlliance": "MGF",
+      "placerKey": "1f67dc80",
+      "blockedSpot": {
+        "team": "DOF",
+        "label": "18",
+        "plannedCreature": "Skorpiovenator"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Centrosaurus",
+      "placedAt": "2026-12-15T00:06:18.000Z",
+      "expiresAt": "2026-12-17T00:06:18.000Z",
+      "placerKey": "65f79536",
+      "blockedSpot": {
+        "team": "CK",
+        "label": "19",
+        "plannedCreature": "Saurornitholestes"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Guidraco",
+      "placedAt": "2026-12-15T11:21:19.000Z",
+      "expiresAt": "2026-12-17T11:21:19.000Z",
+      "placerKey": "65f79536",
+      "blockedSpot": {
+        "team": "PWE",
+        "label": "20",
+        "plannedCreature": "Skorpiovenator"
+      }
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Peloroplites",
+      "placedAt": "2026-12-15T11:23:50.000Z",
+      "expiresAt": "2026-12-17T11:23:50.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a",
+      "blockedSpot": {
+        "team": "ITAH",
+        "label": "20",
+        "plannedCreature": "Saurornitholestes"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 1,
+      "displayName": "Tiger",
+      "placedAt": "2026-12-13T15:20:13.000Z",
+      "expiresAt": "2026-12-15T15:20:13.000Z",
+      "placerKey": "57b7de35",
+      "blockedSpot": {
+        "team": "WIZ",
+        "label": "4",
+        "plannedCreature": "Nothronychus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 1,
+      "displayName": "Fukuisaurus",
+      "placedAt": "2026-12-13T15:34:08.000Z",
+      "expiresAt": "2026-12-15T15:34:08.000Z",
+      "placerKey": "57b7de35",
+      "blockedSpot": {
+        "team": "FM2",
+        "label": "5",
+        "plannedCreature": "Nothronychus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Gigantspinosaurus",
+      "placedAt": "2026-12-13T15:18:21.000Z",
+      "expiresAt": "2026-12-15T15:18:21.000Z",
+      "placerAlliance": "TLDH",
+      "placerKey": "75e773eb",
+      "blockedSpot": {
+        "team": "DS",
+        "label": "6",
+        "plannedCreature": "Animantarx"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Dilophosaurus",
+      "placedAt": "2026-12-13T15:42:14.000Z",
+      "expiresAt": "2026-12-15T15:42:14.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853",
+      "blockedSpot": {
+        "team": "CK",
+        "label": "7",
+        "plannedCreature": "Animantarx"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Rajasaurus",
+      "placedAt": "2026-12-13T16:16:05.000Z",
+      "expiresAt": "2026-12-15T16:16:05.000Z",
+      "placerKey": "7da328b6",
+      "blockedSpot": {
         "team": "NJ",
-        "label": "2",
-        "plannedCreature": "Coelophysis"
+        "label": "8",
+        "plannedCreature": "Brachiosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Shantungosaurus",
+      "placedAt": "2026-12-13T16:39:47.000Z",
+      "expiresAt": "2026-12-15T16:39:47.000Z",
+      "placerKey": "58b34aad",
+      "blockedSpot": {
+        "team": "JV",
+        "label": "9",
+        "plannedCreature": "Brachiosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Coelophysis",
+      "placedAt": "2026-12-13T17:01:45.000Z",
+      "expiresAt": "2026-12-15T17:01:45.000Z",
+      "placerKey": "56de7b57",
+      "blockedSpot": {
+        "team": "SEV",
+        "label": "10",
+        "plannedCreature": "Sphaerotholus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Albertosaurus",
+      "placedAt": "2026-12-13T17:48:29.000Z",
+      "expiresAt": "2026-12-15T17:48:29.000Z",
+      "placerAlliance": "TGB",
+      "placerKey": "580c4d95",
+      "blockedSpot": {
+        "team": "BG",
+        "label": "11",
+        "plannedCreature": "Sphaerotholus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Tapejara",
+      "placedAt": "2026-12-13T20:06:02.000Z",
+      "expiresAt": "2026-12-15T20:06:02.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a",
+      "blockedSpot": {
+        "team": "PG",
+        "label": "12",
+        "plannedCreature": "Aquilops"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Blonde",
+      "placedAt": "2026-12-13T22:34:14.000Z",
+      "expiresAt": "2026-12-15T22:34:14.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853",
+      "blockedSpot": {
+        "team": "FM2",
+        "label": "13",
+        "plannedCreature": "Aquilops"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Fukuiraptor",
+      "placedAt": "2026-12-14T03:48:42.000Z",
+      "expiresAt": "2026-12-16T03:48:42.000Z",
+      "placerAlliance": "JP",
+      "placerKey": "f4f2205e",
+      "blockedSpot": {
+        "team": "TWISE",
+        "label": "14",
+        "plannedCreature": "Bajadasaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Aquilops",
+      "placedAt": "2026-12-14T07:14:48.000Z",
+      "expiresAt": "2026-12-16T07:14:48.000Z",
+      "placerKey": "58b34aad",
+      "blockedSpot": {
+        "team": "GDH",
+        "label": "15",
+        "plannedCreature": "Bajadasaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Leucistic Baryonyx",
+      "placedAt": "2026-12-14T11:17:51.000Z",
+      "expiresAt": "2026-12-16T11:17:51.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a",
+      "blockedSpot": {
+        "team": "TH2",
+        "label": "16",
+        "plannedCreature": "Wuerhosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Sinraptor",
+      "placedAt": "2026-12-14T15:25:05.000Z",
+      "expiresAt": "2026-12-16T15:25:05.000Z",
+      "placerKey": "a150eaab",
+      "blockedSpot": {
+        "team": "TLDH",
+        "label": "17",
+        "plannedCreature": "Wuerhosaurus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Red",
+      "placedAt": "2026-12-14T18:16:31.000Z",
+      "expiresAt": "2026-12-16T18:16:31.000Z",
+      "placerKey": "9f5dcbe7",
+      "blockedSpot": {
+        "team": "DOF",
+        "label": "18",
+        "plannedCreature": "Amphicyon"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Aerotitan",
+      "placedAt": "2026-12-14T23:50:24.000Z",
+      "expiresAt": "2026-12-16T23:50:24.000Z",
+      "placerKey": "65f79536",
+      "blockedSpot": {
+        "team": "CK",
+        "label": "19",
+        "plannedCreature": "Struthiomimus"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Peloroplites",
+      "placedAt": "2026-12-15T11:20:58.000Z",
+      "expiresAt": "2026-12-17T11:20:58.000Z",
+      "placerKey": "65f79536",
+      "blockedSpot": {
+        "team": "PWE",
+        "label": "20",
+        "plannedCreature": "Amphicyon"
+      }
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Alioramus",
+      "placedAt": "2026-12-15T11:22:35.000Z",
+      "expiresAt": "2026-12-17T11:22:35.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853",
+      "blockedSpot": {
+        "team": "ITAH",
+        "label": "20",
+        "plannedCreature": "Struthiomimus"
       }
     },
     {
@@ -832,8 +2151,8 @@
       "placerAlliance": "WAO",
       "placerKey": "1c1eb2f5",
       "blockedSpot": {
-        "team": "SEV",
-        "label": "3",
+        "team": "NJ",
+        "label": "2",
         "plannedCreature": "Coelophysis"
       }
     },
@@ -875,8 +2194,8 @@
       "placerName": "FireStorm",
       "placerGamerId": "FireStorm#0361",
       "blockedSpot": {
-        "team": "DS",
-        "label": "18",
+        "team": "DM",
+        "label": "20",
         "plannedCreature": "Blue"
       }
     },
@@ -901,13 +2220,64 @@
       "expiresAt": "2026-12-16T19:26:03.000Z",
       "placerKey": "aa94d5b9",
       "blockedSpot": {
-        "team": "DS",
-        "label": "18",
+        "team": "DM",
+        "label": "20",
         "plannedCreature": "Preondactylus"
       }
     }
   ],
   "rogueHistory": [
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Peloroplites",
+      "placedAt": "2026-12-15T11:23:50.000Z",
+      "expiresAt": "2026-12-17T11:23:50.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Alioramus",
+      "placedAt": "2026-12-15T11:22:35.000Z",
+      "expiresAt": "2026-12-17T11:22:35.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Guidraco",
+      "placedAt": "2026-12-15T11:21:19.000Z",
+      "expiresAt": "2026-12-17T11:21:19.000Z",
+      "placerKey": "65f79536"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Peloroplites",
+      "placedAt": "2026-12-15T11:20:58.000Z",
+      "expiresAt": "2026-12-17T11:20:58.000Z",
+      "placerKey": "65f79536"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Centrosaurus",
+      "placedAt": "2026-12-15T00:06:18.000Z",
+      "expiresAt": "2026-12-17T00:06:18.000Z",
+      "placerKey": "65f79536"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Aerotitan",
+      "placedAt": "2026-12-14T23:50:24.000Z",
+      "expiresAt": "2026-12-16T23:50:24.000Z",
+      "placerKey": "65f79536"
+    },
     {
       "sanctuaryCode": "S3",
       "enclosure": 3,
@@ -925,6 +2295,39 @@
       "placedAt": "2026-12-14T19:26:03.000Z",
       "expiresAt": "2026-12-16T19:26:03.000Z",
       "placerKey": "aa94d5b9"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Aquilops",
+      "placedAt": "2026-12-14T18:26:21.000Z",
+      "expiresAt": "2026-12-16T18:26:21.000Z",
+      "placerAlliance": "MGF",
+      "placerKey": "1f67dc80"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Red",
+      "placedAt": "2026-12-14T18:16:31.000Z",
+      "expiresAt": "2026-12-16T18:16:31.000Z",
+      "placerKey": "9f5dcbe7"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Toro",
+      "placedAt": "2026-12-14T15:25:43.000Z",
+      "expiresAt": "2026-12-16T15:25:43.000Z",
+      "placerKey": "a150eaab"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Sinraptor",
+      "placedAt": "2026-12-14T15:25:05.000Z",
+      "expiresAt": "2026-12-16T15:25:05.000Z",
+      "placerKey": "a150eaab"
     },
     {
       "sanctuaryCode": "S4",
@@ -945,6 +2348,25 @@
       "placerKey": "829bb795"
     },
     {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Leucistic Baryonyx",
+      "placedAt": "2026-12-14T11:17:51.000Z",
+      "expiresAt": "2026-12-16T11:17:51.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Arctodus",
+      "placedAt": "2026-12-14T11:16:00.000Z",
+      "expiresAt": "2026-12-16T11:16:00.000Z",
+      "placerKey": "5463d391",
+      "placerName": "Ozeromed",
+      "placerGamerId": "Ozeromed#7985"
+    },
+    {
       "sanctuaryCode": "S3",
       "enclosure": 3,
       "displayName": "Thylacosmilus",
@@ -954,6 +2376,195 @@
       "placerKey": "89afe37a",
       "placerName": "Ozerome4",
       "placerGamerId": "Ozerome4#2762"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Aquilops",
+      "placedAt": "2026-12-14T07:14:48.000Z",
+      "expiresAt": "2026-12-16T07:14:48.000Z",
+      "placerKey": "58b34aad"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Herrerasaurus",
+      "placedAt": "2026-12-14T07:11:51.000Z",
+      "expiresAt": "2026-12-16T07:11:51.000Z",
+      "placerKey": "58b34aad"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 3,
+      "displayName": "Fukuiraptor",
+      "placedAt": "2026-12-14T03:48:42.000Z",
+      "expiresAt": "2026-12-16T03:48:42.000Z",
+      "placerAlliance": "JP",
+      "placerKey": "f4f2205e"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 3,
+      "displayName": "Brachiosaurus",
+      "placedAt": "2026-12-14T03:44:58.000Z",
+      "expiresAt": "2026-12-16T03:44:58.000Z",
+      "placerAlliance": "JP",
+      "placerKey": "10b56771"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Blonde",
+      "placedAt": "2026-12-13T22:34:14.000Z",
+      "expiresAt": "2026-12-15T22:34:14.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Alioramus",
+      "placedAt": "2026-12-13T22:28:33.000Z",
+      "expiresAt": "2026-12-15T22:28:33.000Z",
+      "placerKey": "56de7b57"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Deinosuchus",
+      "placedAt": "2026-12-13T20:06:25.000Z",
+      "expiresAt": "2026-12-15T20:06:25.000Z",
+      "placerAlliance": "TGB",
+      "placerKey": "10631f2a"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Tapejara",
+      "placedAt": "2026-12-13T20:06:02.000Z",
+      "expiresAt": "2026-12-15T20:06:02.000Z",
+      "placerAlliance": "DS",
+      "placerKey": "a794067a"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Albertosaurus",
+      "placedAt": "2026-12-13T17:48:29.000Z",
+      "expiresAt": "2026-12-15T17:48:29.000Z",
+      "placerAlliance": "TGB",
+      "placerKey": "580c4d95"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sinraptor",
+      "placedAt": "2026-12-13T17:40:49.000Z",
+      "expiresAt": "2026-12-15T17:40:49.000Z",
+      "placerAlliance": "TLDH",
+      "placerKey": "c911e4a3"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Coelophysis",
+      "placedAt": "2026-12-13T17:01:45.000Z",
+      "expiresAt": "2026-12-15T17:01:45.000Z",
+      "placerKey": "56de7b57"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Shantungosaurus",
+      "placedAt": "2026-12-13T16:39:47.000Z",
+      "expiresAt": "2026-12-15T16:39:47.000Z",
+      "placerKey": "58b34aad"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Rajasaurus",
+      "placedAt": "2026-12-13T16:16:05.000Z",
+      "expiresAt": "2026-12-15T16:16:05.000Z",
+      "placerKey": "7da328b6"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sphaerotholus",
+      "placedAt": "2026-12-13T15:49:18.000Z",
+      "expiresAt": "2026-12-15T15:49:18.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Dilophosaurus",
+      "placedAt": "2026-12-13T15:42:14.000Z",
+      "expiresAt": "2026-12-15T15:42:14.000Z",
+      "placerKey": "c2901e29",
+      "placerName": "Ozerome",
+      "placerGamerId": "Ozerome#7853"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Preondactylus",
+      "placedAt": "2026-12-13T15:34:44.000Z",
+      "expiresAt": "2026-12-15T15:34:44.000Z",
+      "placerKey": "4c003ecb"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 1,
+      "displayName": "Fukuisaurus",
+      "placedAt": "2026-12-13T15:34:08.000Z",
+      "expiresAt": "2026-12-15T15:34:08.000Z",
+      "placerKey": "57b7de35"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Sonorasaurus",
+      "placedAt": "2026-12-13T15:27:30.000Z",
+      "expiresAt": "2026-12-15T15:27:30.000Z",
+      "placerKey": "4c003ecb"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 2,
+      "displayName": "Titanosaurus",
+      "placedAt": "2026-12-13T15:23:52.000Z",
+      "expiresAt": "2026-12-15T15:23:52.000Z",
+      "placerKey": "4c003ecb"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 1,
+      "displayName": "Tiger",
+      "placedAt": "2026-12-13T15:20:13.000Z",
+      "expiresAt": "2026-12-15T15:20:13.000Z",
+      "placerKey": "57b7de35"
+    },
+    {
+      "sanctuaryCode": "S1",
+      "enclosure": 1,
+      "displayName": "Panthera",
+      "placedAt": "2026-12-13T15:18:40.000Z",
+      "expiresAt": "2026-12-15T15:18:40.000Z",
+      "placerKey": "2b2a53d7"
+    },
+    {
+      "sanctuaryCode": "S2",
+      "enclosure": 2,
+      "displayName": "Gigantspinosaurus",
+      "placedAt": "2026-12-13T15:18:21.000Z",
+      "expiresAt": "2026-12-15T15:18:21.000Z",
+      "placerAlliance": "TLDH",
+      "placerKey": "75e773eb"
     },
     {
       "sanctuaryCode": "S3",
