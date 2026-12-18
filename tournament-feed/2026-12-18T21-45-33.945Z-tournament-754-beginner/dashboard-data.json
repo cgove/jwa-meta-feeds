@@ -1,0 +1,492 @@
+{
+  "captured_at": "2026-12-18T21:45:33.945Z",
+  "captured_team_count": 6,
+  "display_rules": {
+    "show_enhancements": false,
+    "show_levels": false,
+    "show_stat_boosts": false,
+    "standardized_level": 35
+  },
+  "event": {
+    "is_arena": false,
+    "name": "[Tournament] TOURNAMENT! (Beginner League)",
+    "ladder": "beginner",
+    "standardized_level": 35,
+    "stat_boosts_enabled": false,
+    "tournament_rules": [
+      {
+        "kind": "format",
+        "label": "Skill (Level 35)"
+      },
+      {
+        "kind": "rarity",
+        "label": "Observed Rarities",
+        "values": [
+          "Common",
+          "Omega"
+        ]
+      }
+    ],
+    "starts_at_unix_ms": 1797606000000,
+    "ends_at_unix_ms": 1797865200000
+  },
+  "leaderboard_id": "754",
+  "anonymized_teams": [
+    {
+      "creatures": [
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f289642fd47fdc443af2f4c682c5b500",
+          "display_name": "Coelurosauravus",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 1
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 36,
+            "Attack": 23,
+            "Speed": 8,
+            "Armor": 9,
+            "Crit": 1,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "46fae393388f75c48ae9186844a3dd78",
+          "display_name": "Australotitan",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 14,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "cbcfb363fa1ce504eb50dc48fa524824",
+          "display_name": "Masiakasaurus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 20,
+            "Attack": 3,
+            "Speed": 2,
+            "Armor": 3,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f21f4370c60996849b7eb30abc89114a",
+          "display_name": "Stegosaurus Ungulatus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 10,
+            "Attack": 2,
+            "Speed": 2,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "17ee06ce2bd1bad439d9cf1fcd8be0b8",
+          "display_name": "Diablocera",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 7,
+            "Attack": 2,
+            "Speed": 5,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 7,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 2
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 3
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "3d7c6d458014103499bdaa1e1275fbd1",
+          "display_name": "Nundasuchus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "17ee06ce2bd1bad439d9cf1fcd8be0b8",
+          "display_name": "Diablocera",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f21f4370c60996849b7eb30abc89114a",
+          "display_name": "Stegosaurus Ungulatus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 4,
+            "Attack": 4,
+            "Speed": 2,
+            "Armor": 2,
+            "Crit": 2,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "cbcfb363fa1ce504eb50dc48fa524824",
+          "display_name": "Masiakasaurus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 4
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 23,
+            "Attack": 19,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 11,
+            "Crit Dmg": 24
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "233be998d9e98bb4e8ab454933d3f66b",
+          "display_name": "Apatosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "47bcbc8930db1564fb71bd89a3625d81",
+          "display_name": "Parasaurolophus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 5
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "07199fcf0808f804aa976a5c704ead36",
+          "display_name": "Glyptodon",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "7a9b3765e40114c47a12751d6fa4bbc1",
+          "display_name": "Deinonychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 7
+    }
+  ],
+  "schema_version": "jwa-dashboard.public.v2"
+}
