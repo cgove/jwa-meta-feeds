@@ -1,13 +1,13 @@
 {
   "schemaVersion": "jwa-alliance-tourney-feed.v1",
-  "updatedAt": "2026-12-20T22:01:06.582Z",
-  "activeMemberCount": 48,
+  "updatedAt": "2026-12-21T16:33:49.209Z",
+  "activeMemberCount": 49,
   "weeks": [
     {
       "tournamentTitle": "Tournament 754",
       "startsAt": "2026-12-18T15:00:00.000Z",
       "endsAt": "2026-12-21T15:00:00.000Z",
-      "requiredTier": 15,
+      "requiredTier": 10,
       "multiplier": 1,
       "sundayCheck": {
         "capturedAt": "2026-12-20T22:01:06.582Z",
@@ -18,12 +18,8 @@
         "excludedCount": 1,
         "membersByTier": [
           {
-            "tier": 15,
-            "count": 30
-          },
-          {
             "tier": 10,
-            "count": 0
+            "count": 30
           },
           {
             "tier": 5,
@@ -32,6 +28,28 @@
           {
             "tier": 0,
             "count": 13
+          }
+        ]
+      },
+      "finalCheck": {
+        "capturedAt": "2026-12-21T16:33:49.209Z",
+        "totalAlliancePoints": 611566,
+        "completeCount": 45,
+        "incompleteCount": 3,
+        "unknownCount": 0,
+        "excludedCount": 1,
+        "membersByTier": [
+          {
+            "tier": 10,
+            "count": 45
+          },
+          {
+            "tier": 5,
+            "count": 3
+          },
+          {
+            "tier": 0,
+            "count": 0
           }
         ]
       }
