@@ -1,0 +1,5795 @@
+{
+  "captured_at": "2026-12-26T01:03:54.753Z",
+  "captured_team_count": 57,
+  "display_rules": {
+    "show_enhancements": true,
+    "show_levels": true,
+    "show_stat_boosts": true,
+    "standardized_level": null
+  },
+  "event": {
+    "is_arena": false,
+    "name": "[Tournament] Tournament 756 (Beginner League)",
+    "ladder": "beginner",
+    "standardized_level": null,
+    "stat_boosts_enabled": true,
+    "tournament_rules": [
+      {
+        "kind": "format",
+        "label": "Advantage (Boosts On)"
+      },
+      {
+        "kind": "rarity",
+        "label": "Observed Rarities",
+        "values": [
+          "Common",
+          "Legendary",
+          "Unique"
+        ]
+      }
+    ],
+    "starts_at_unix_ms": 1798210800000,
+    "ends_at_unix_ms": 1798470000000
+  },
+  "leaderboard_id": "756",
+  "anonymized_teams": [
+    {
+      "creatures": [
+        {
+          "creature_id": "64f9c622c82c96449875cf45546a84c8",
+          "display_name": "Alloraptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bfddfe5b56dbab04c822794a3c4263b7",
+          "display_name": "Armbruster's Wolf",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 1
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "07199fcf0808f804aa976a5c704ead36",
+          "display_name": "Glyptodon",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7f2212edc5eb5a74585ed6ab4acea58d",
+          "display_name": "Miragaia",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 2
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bfddfe5b56dbab04c822794a3c4263b7",
+          "display_name": "Armbruster's Wolf",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 3
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "64f9c622c82c96449875cf45546a84c8",
+          "display_name": "Alloraptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7e9a3dedb0bdfb846bdea6e74715e610",
+          "display_name": "Dimetrodon Gen 2",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 4
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d1f79384089f36d47a3a2347698dd92e",
+          "display_name": "Rebirth Quetzalcoatlus",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "563cbf85b2ad7c14793c1771bd837001",
+          "display_name": "Rebirth Spinosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "9d223decc1c9b6f44ac56659a57b7128",
+          "display_name": "Rebirth Raptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bfddfe5b56dbab04c822794a3c4263b7",
+          "display_name": "Armbruster's Wolf",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 5
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d2b7c73e53b0c794daf8ece3e5eb31dc",
+          "display_name": "Thoradolosaur",
+          "enhancement_level": 0,
+          "level": 21,
+          "rarity": "Unique",
+          "stat_boosts": {
+            "Health": 2,
+            "Attack": 1,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 19,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 2,
+            "Attack": 5,
+            "Speed": 4
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 0,
+            "Speed": 2
+          }
+        },
+        {
+          "creature_id": "05c091b777f273f45a76b74c27ecaa39",
+          "display_name": "Lystrosuchus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "1c860b6f1bd221642aa11e7d7fa98e7e",
+          "display_name": "Coelhaast",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3fcda063b30a4944eba65fac1d08392c",
+          "display_name": "Arctalces",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6642edd926cc9d849a45695e3a41cd7c",
+          "display_name": "Thylaconyx",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a68c3f046ad208240bfcb9f98a210e85",
+          "display_name": "Tryostronix",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 6
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a0dd183293063e34186a7cd6d2e40d6e",
+          "display_name": "Dracoceratops",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 0,
+            "Speed": 1
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 7
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 8
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 9
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3d7c6d458014103499bdaa1e1275fbd1",
+          "display_name": "Nundasuchus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 10
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "64f9c622c82c96449875cf45546a84c8",
+          "display_name": "Alloraptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3d7c6d458014103499bdaa1e1275fbd1",
+          "display_name": "Nundasuchus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 11
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "521ab81061d6397449003514af38d51e",
+          "display_name": "Ophiacodon",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 13
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "219d415320673ce4fa4245d507b64f06",
+          "display_name": "Archaeotherium",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d9b0a25502429834ab413e3fa1b0ccf4",
+          "display_name": "Tanycolagreus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "720e7958b13ebbb4f9f1939a1c2e4901",
+          "display_name": "Centrosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7a9b3765e40114c47a12751d6fa4bbc1",
+          "display_name": "Deinonychus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 14
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 15
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 1
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a0dd183293063e34186a7cd6d2e40d6e",
+          "display_name": "Dracoceratops",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 1,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 16
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 17
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3fcda063b30a4944eba65fac1d08392c",
+          "display_name": "Arctalces",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0fffaf314f9a50d4781acf11dcb09ac6",
+          "display_name": "Skoolasaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bcb5598b0334ffe4db3f698426e7fc3e",
+          "display_name": "Allosinosaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3129b8df0efbac749b1f577ead93831e",
+          "display_name": "Deinocheirus",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 18
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 19
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 2,
+            "Speed": 3
+          }
+        },
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3fcda063b30a4944eba65fac1d08392c",
+          "display_name": "Arctalces",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6642edd926cc9d849a45695e3a41cd7c",
+          "display_name": "Thylaconyx",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bcb5598b0334ffe4db3f698426e7fc3e",
+          "display_name": "Allosinosaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 20
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 1,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bfddfe5b56dbab04c822794a3c4263b7",
+          "display_name": "Armbruster's Wolf",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "219d415320673ce4fa4245d507b64f06",
+          "display_name": "Archaeotherium",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 21
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c5f6b4359b1e272438603800991fc4c5",
+          "display_name": "Scelidosaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 22
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 24
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "64f9c622c82c96449875cf45546a84c8",
+          "display_name": "Alloraptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "b02ca4f3625b0cd48a4b91d2bd271432",
+          "display_name": "Indoraptor Gen 2",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 25
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3d7c6d458014103499bdaa1e1275fbd1",
+          "display_name": "Nundasuchus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fab487380a02cea48ac2e1a2ff516c5a",
+          "display_name": "Majungasaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 26
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "233be998d9e98bb4e8ab454933d3f66b",
+          "display_name": "Apatosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6de804984b44fb5469d57aa0cd8bd3c6",
+          "display_name": "Stygimoloch Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "73a6e80799790a940941bd4d2780e498",
+          "display_name": "Phorusrhacos",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 27
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6df677f9b5d2130409b379d0673b5289",
+          "display_name": "Nyctosaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "b5807fa4599456f46b5a796b219af064",
+          "display_name": "Smilocephalosaurus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7f2212edc5eb5a74585ed6ab4acea58d",
+          "display_name": "Miragaia",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 28
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 1
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 30
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "47bcbc8930db1564fb71bd89a3625d81",
+          "display_name": "Parasaurolophus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 31
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3fcda063b30a4944eba65fac1d08392c",
+          "display_name": "Arctalces",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c5f6b4359b1e272438603800991fc4c5",
+          "display_name": "Scelidosaurus",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "24f0600677a7115408d9fb11d6b9571f",
+          "display_name": "Tarbognathus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "624a3e694f9a3bc4fb83413691a5f387",
+          "display_name": "Tyrannosaur Buck",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 32
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "521ab81061d6397449003514af38d51e",
+          "display_name": "Ophiacodon",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 33
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 34
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 35
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 36
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3338e282d20199947a2af1e7eb8f9378",
+          "display_name": "Triceratops Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 37
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 38
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7e9a3dedb0bdfb846bdea6e74715e610",
+          "display_name": "Dimetrodon Gen 2",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 39
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 19,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 3,
+            "Attack": 2,
+            "Speed": 3
+          }
+        },
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 1,
+            "Attack": 1,
+            "Speed": 1
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 1,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a1954a30d464c904e9b7b5b187105bf5",
+          "display_name": "Utasinoraptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "24f0600677a7115408d9fb11d6b9571f",
+          "display_name": "Tarbognathus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 40
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c336f78189584884ab155b6023756d6c",
+          "display_name": "Panthera Blytheae",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "b3470a9f959bdee4bb89d138566765ad",
+          "display_name": "Sarcosuchus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 42
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 43
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "f289642fd47fdc443af2f4c682c5b500",
+          "display_name": "Coelurosauravus",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 44
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 46
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "69601b5c3cd804f4eb5d805cfc4c0d05",
+          "display_name": "Diplocaulus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "720e7958b13ebbb4f9f1939a1c2e4901",
+          "display_name": "Centrosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 47
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "4f978a948c14f2d45a87de42e7f5154e",
+          "display_name": "Monomimus",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "454177e4aade7ea4bb87ee6cab53c736",
+          "display_name": "Gallimimus",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c46a6c9f67e312145bb688ad6a237616",
+          "display_name": "Saurornitholestes",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 48
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "bfddfe5b56dbab04c822794a3c4263b7",
+          "display_name": "Armbruster's Wolf",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "07199fcf0808f804aa976a5c704ead36",
+          "display_name": "Glyptodon",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 49
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 50
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "dd3c9d1a04e71c8459fbb944b35ad10a",
+          "display_name": "Scolosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c820f6f982697214780ebdb5b0e25eb4",
+          "display_name": "Euoplocephalus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 51
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 52
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "07199fcf0808f804aa976a5c704ead36",
+          "display_name": "Glyptodon",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3129b8df0efbac749b1f577ead93831e",
+          "display_name": "Deinocheirus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d9b0a25502429834ab413e3fa1b0ccf4",
+          "display_name": "Tanycolagreus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 54
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "cbfdb4369a75059448eb2cb47099b533",
+          "display_name": "Parasaurolophus Lux",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "f289642fd47fdc443af2f4c682c5b500",
+          "display_name": "Coelurosauravus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "b3470a9f959bdee4bb89d138566765ad",
+          "display_name": "Sarcosuchus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3338e282d20199947a2af1e7eb8f9378",
+          "display_name": "Triceratops Gen 2",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "521ab81061d6397449003514af38d51e",
+          "display_name": "Ophiacodon",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 55
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 56
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "a27ab798c90a027419fed86d0d1eb6ea",
+          "display_name": "Tyrannosaur Doe",
+          "enhancement_level": 0,
+          "level": 19,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "bc15b8ea8518eb649a0e478a8a75c3d8",
+          "display_name": "Eremoceros",
+          "enhancement_level": 0,
+          "level": 18,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7980e00f63d8f364b9789155469731ec",
+          "display_name": "Rexy",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "b02ca4f3625b0cd48a4b91d2bd271432",
+          "display_name": "Indoraptor Gen 2",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "13c41ef6670ded74e81cbd64058dedef",
+          "display_name": "Rebel",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "2a429877cc8ed91468165257eb7f958e",
+          "display_name": "Gigaspikasaur",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a901418c746c93a4ea050b6c27b4ccb0",
+          "display_name": "Indominus Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cb087bec488e3024aa36642721495bac",
+          "display_name": "Scorpios Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 57
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "eafaf81bfe116e74181acabdb6ccc2e2",
+          "display_name": "Tarbosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 58
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c04704d5cd102144a92fee784f5ac06c",
+          "display_name": "Purussaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "73a6e80799790a940941bd4d2780e498",
+          "display_name": "Phorusrhacos",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7a9b3765e40114c47a12751d6fa4bbc1",
+          "display_name": "Deinonychus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 59
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 60
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "197cf87bb8ff1704b9cd26a1e7db6227",
+          "display_name": "Dimorphodon",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "fdfbd81c6a886304188afdf568c0efc0",
+          "display_name": "Suchomimus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6de804984b44fb5469d57aa0cd8bd3c6",
+          "display_name": "Stygimoloch Gen 2",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "dd3c9d1a04e71c8459fbb944b35ad10a",
+          "display_name": "Scolosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "219d415320673ce4fa4245d507b64f06",
+          "display_name": "Archaeotherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6cd31f7a733748d4e9d2acf8d5f4140b",
+          "display_name": "Allosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "a528cecc3c8b5b64c967d3fda04c8b59",
+          "display_name": "Eremotherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 61
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "aacbb9d028ffb314a9c366d263e9c337",
+          "display_name": "Brontotherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "cea48b15524d54b4d95a0bab2a25c84f",
+          "display_name": "Ankylosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d1f0d687b433300449a7f859dfa26d50",
+          "display_name": "Stegosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "c548cf8f4a9aac14e86987f4bd8c028b",
+          "display_name": "Dracorex Gen 2",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "3338e282d20199947a2af1e7eb8f9378",
+          "display_name": "Triceratops Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "07199fcf0808f804aa976a5c704ead36",
+          "display_name": "Glyptodon",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "454177e4aade7ea4bb87ee6cab53c736",
+          "display_name": "Gallimimus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 62
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "6e0a14e7ee9638a489fd789ab338c39a",
+          "display_name": "Monolophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "6e24016758a3a144cb7535c5724dc735",
+          "display_name": "Irritator Gen 2",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "0dee125637e62a64cbea0b93b399b271",
+          "display_name": "Plateosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7d489ac1c78a4334aacfe21ebd80c6a1",
+          "display_name": "Lythronax",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "7ecb7ddde82890d4383a4dd12ab1d383",
+          "display_name": "Amphicyon",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "d68154523709065428673ee33dca2e13",
+          "display_name": "Velociraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "233be998d9e98bb4e8ab454933d3f66b",
+          "display_name": "Apatosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        },
+        {
+          "creature_id": "51b01ef2b42be484da2e5188ec066cda",
+          "display_name": "Dilophosaurus Gen 2",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common",
+          "stat_boosts": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0
+          }
+        }
+      ],
+      "rank_band_start": 63
+    }
+  ],
+  "schema_version": "jwa-dashboard.public.v2"
+}

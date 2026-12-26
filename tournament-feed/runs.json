@@ -138,5 +138,12 @@
     "captured_at": "2026-12-21T12:32:02.352Z",
     "label": "[Tournament] TOURNAMENT! (Jurassic Masters)",
     "ladder": "worldchampions"
+  },
+  {
+    "snapshot_folder": "2026-12-26T01-03-54.753Z-tournament-756-beginner",
+    "leaderboard_id": "756",
+    "captured_at": "2026-12-26T01:03:54.753Z",
+    "label": "[Tournament] Tournament 756 (Beginner League)",
+    "ladder": "beginner"
   }
 ]
