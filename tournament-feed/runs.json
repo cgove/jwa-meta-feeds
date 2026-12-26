@@ -152,5 +152,12 @@
     "captured_at": "2026-12-26T01:30:31.607Z",
     "label": "[Tournament] Tournament 756 (Beginner League)",
     "ladder": "beginner"
+  },
+  {
+    "snapshot_folder": "2026-12-26T07-34-34.100Z-tournament-756-beginner",
+    "leaderboard_id": "756",
+    "captured_at": "2026-12-26T07:34:34.100Z",
+    "label": "[Tournament] Tournament 756 (Beginner League)",
+    "ladder": "beginner"
   }
 ]
