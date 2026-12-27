@@ -1,7 +1,7 @@
 {
   "schemaVersion": "jwa-alliance-tourney-feed.v1",
-  "updatedAt": "2026-12-27T06:43:41.392Z",
-  "activeMemberCount": 49,
+  "updatedAt": "2026-12-27T10:02:42.229Z",
+  "activeMemberCount": 48,
   "weeks": [
     {
       "tournamentTitle": "Tournament 756",
@@ -85,6 +85,32 @@
             {
               "tier": 0,
               "count": 21
+            }
+          ]
+        },
+        {
+          "capturedAt": "2026-12-27T10:02:42.229Z",
+          "totalAlliancePoints": 732459,
+          "completeCount": 26,
+          "incompleteCount": 21,
+          "unknownCount": 0,
+          "excludedCount": 1,
+          "membersByTier": [
+            {
+              "tier": 15,
+              "count": 26
+            },
+            {
+              "tier": 10,
+              "count": 0
+            },
+            {
+              "tier": 5,
+              "count": 3
+            },
+            {
+              "tier": 0,
+              "count": 18
             }
           ]
         }
