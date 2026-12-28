@@ -1,13 +1,13 @@
 {
   "schemaVersion": "jwa-alliance-tourney-feed.v1",
-  "updatedAt": "2026-12-28T13:03:56.778Z",
+  "updatedAt": "2026-12-28T17:09:34.639Z",
   "activeMemberCount": 49,
   "weeks": [
     {
       "tournamentTitle": "Tournament 756",
       "startsAt": "2026-12-25T15:00:00.000Z",
       "endsAt": "2026-12-28T15:00:00.000Z",
-      "requiredTier": 15,
+      "requiredTier": 10,
       "multiplier": 1,
       "progressChecks": [
         {
@@ -19,12 +19,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 24
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 24
             },
             {
               "tier": 5,
@@ -45,12 +41,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 24
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 24
             },
             {
               "tier": 5,
@@ -71,12 +63,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 24
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 24
             },
             {
               "tier": 5,
@@ -97,12 +85,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 26
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 26
             },
             {
               "tier": 5,
@@ -123,12 +107,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 26
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 26
             },
             {
               "tier": 5,
@@ -149,12 +129,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 33
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 33
             },
             {
               "tier": 5,
@@ -175,12 +151,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 44
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 44
             },
             {
               "tier": 5,
@@ -201,12 +173,8 @@
           "excludedCount": 1,
           "membersByTier": [
             {
-              "tier": 15,
-              "count": 45
-            },
-            {
               "tier": 10,
-              "count": 0
+              "count": 45
             },
             {
               "tier": 5,
@@ -228,12 +196,8 @@
         "excludedCount": 1,
         "membersByTier": [
           {
-            "tier": 15,
-            "count": 33
-          },
-          {
             "tier": 10,
-            "count": 0
+            "count": 33
           },
           {
             "tier": 5,
@@ -242,6 +206,28 @@
           {
             "tier": 0,
             "count": 12
+          }
+        ]
+      },
+      "finalCheck": {
+        "capturedAt": "2026-12-28T17:09:34.639Z",
+        "totalAlliancePoints": 814287,
+        "completeCount": 46,
+        "incompleteCount": 2,
+        "unknownCount": 0,
+        "excludedCount": 1,
+        "membersByTier": [
+          {
+            "tier": 10,
+            "count": 46
+          },
+          {
+            "tier": 5,
+            "count": 1
+          },
+          {
+            "tier": 0,
+            "count": 1
           }
         ]
       }
