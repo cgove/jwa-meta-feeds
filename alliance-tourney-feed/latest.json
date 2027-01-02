@@ -1,8 +1,39 @@
 {
   "schemaVersion": "jwa-alliance-tourney-feed.v1",
-  "updatedAt": "2026-12-28T17:09:34.639Z",
-  "activeMemberCount": 49,
+  "updatedAt": "2027-01-02T02:05:33.212Z",
+  "activeMemberCount": 48,
   "weeks": [
+    {
+      "tournamentTitle": "Tournament 757",
+      "startsAt": "2027-01-01T15:00:00.000Z",
+      "endsAt": "2027-01-04T15:00:00.000Z",
+      "requiredTier": 10,
+      "multiplier": 1,
+      "progressChecks": [
+        {
+          "capturedAt": "2027-01-02T02:05:33.212Z",
+          "totalAlliancePoints": 876089,
+          "completeCount": 12,
+          "incompleteCount": 35,
+          "unknownCount": 0,
+          "excludedCount": 1,
+          "membersByTier": [
+            {
+              "tier": 10,
+              "count": 12
+            },
+            {
+              "tier": 5,
+              "count": 1
+            },
+            {
+              "tier": 0,
+              "count": 34
+            }
+          ]
+        }
+      ]
+    },
     {
       "tournamentTitle": "Tournament 756",
       "startsAt": "2026-12-25T15:00:00.000Z",
