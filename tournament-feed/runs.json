@@ -215,5 +215,12 @@
     "captured_at": "2026-12-28T12:19:08.031Z",
     "label": "[Tournament] Tournament 756 (Jurassic Masters)",
     "ladder": "worldchampions"
+  },
+  {
+    "snapshot_folder": "2027-01-02T02-29-57.251Z-tournament-757-beginner",
+    "leaderboard_id": "757",
+    "captured_at": "2027-01-02T02:29:57.251Z",
+    "label": "[Tournament] COUNTDOWN TOURNAMENT! (Beginner League)",
+    "ladder": "beginner"
   }
 ]

@@ -1,0 +1,5517 @@
+{
+  "captured_at": "2027-01-02T02:29:57.251Z",
+  "captured_team_count": 76,
+  "display_rules": {
+    "show_enhancements": false,
+    "show_levels": false,
+    "show_stat_boosts": false,
+    "standardized_level": 35
+  },
+  "event": {
+    "is_arena": false,
+    "name": "[Tournament] COUNTDOWN TOURNAMENT! (Beginner League)",
+    "ladder": "beginner",
+    "standardized_level": 35,
+    "stat_boosts_enabled": false,
+    "tournament_rules": [
+      {
+        "kind": "format",
+        "label": "Skill (Level 35)"
+      },
+      {
+        "kind": "rarity",
+        "label": "Observed Rarities",
+        "values": [
+          "Common",
+          "Rare",
+          "Epic",
+          "Legendary",
+          "Unique",
+          "Omega"
+        ]
+      }
+    ],
+    "starts_at_unix_ms": 1798815600000,
+    "ends_at_unix_ms": 1799074800000
+  },
+  "leaderboard_id": "757",
+  "anonymized_teams": [
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 26,
+            "Attack": 37,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 7,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 1
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 2
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 5,
+            "Speed": 1,
+            "Armor": 10,
+            "Crit": 11,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 3
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 4
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 44,
+            "Attack": 45,
+            "Speed": 11,
+            "Armor": 5,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 5
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 28,
+            "Attack": 36,
+            "Speed": 0,
+            "Armor": 6,
+            "Crit": 6,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 16,
+            "Attack": 6,
+            "Speed": 1,
+            "Armor": 4,
+            "Crit": 1,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 6
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 7
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 6,
+            "Crit Dmg": 15
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 7
+          },
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 7
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 8
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "d1f79384089f36d47a3a2347698dd92e",
+          "display_name": "Rebirth Quetzalcoatlus",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "9d223decc1c9b6f44ac56659a57b7128",
+          "display_name": "Rebirth Raptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 35,
+            "Attack": 52,
+            "Speed": 11,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 9
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 19,
+            "Attack": 28,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 15,
+            "Crit Dmg": 15
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 1,
+            "Attack": 2,
+            "Speed": 1,
+            "Armor": 1,
+            "Crit": 1,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 10
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 11
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "bb7fa80fe64e17c4695a083b5d21a64b",
+          "display_name": "Alioramus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 12
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 13
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 25,
+            "Attack": 40,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 5,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 21,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 14
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 16
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 17
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 19
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "5e01fe2a9675dc44aba4b1b46b86e1d6",
+          "display_name": "Cryolophosaurus Mattel",
+          "enhancement_level": 0,
+          "level": 21,
+          "rarity": "Unique"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 17,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 20
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 28,
+            "Attack": 26,
+            "Speed": 0,
+            "Armor": 7,
+            "Crit": 9,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 1,
+            "Attack": 3,
+            "Speed": 0,
+            "Armor": 3,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 21
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 23,
+            "Attack": 39,
+            "Speed": 6,
+            "Armor": 0,
+            "Crit": 1,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 22
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 23
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
+          "display_name": "Stomatosuchus Mattel",
+          "enhancement_level": 0,
+          "level": 21,
+          "rarity": "Unique"
+        },
+        {
+          "creature_id": "5e01fe2a9675dc44aba4b1b46b86e1d6",
+          "display_name": "Cryolophosaurus Mattel",
+          "enhancement_level": 0,
+          "level": 21,
+          "rarity": "Unique"
+        },
+        {
+          "creature_id": "9d223decc1c9b6f44ac56659a57b7128",
+          "display_name": "Rebirth Raptor",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "bb7fa80fe64e17c4695a083b5d21a64b",
+          "display_name": "Alioramus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 24
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 29,
+            "Attack": 15,
+            "Speed": 1,
+            "Armor": 10,
+            "Crit": 12,
+            "Crit Dmg": 10
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 3,
+            "Speed": 0,
+            "Armor": 4,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 25
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 27
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 28
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 29
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "bb7fa80fe64e17c4695a083b5d21a64b",
+          "display_name": "Alioramus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 31
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 28,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 32
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "44ec1b9095916674795d34bcafc444e3",
+          "display_name": "Peloroplites",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 33,
+            "Attack": 29,
+            "Speed": 1,
+            "Armor": 6,
+            "Crit": 0,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 33
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 34
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 35
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 36
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 37
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 26,
+            "Attack": 37,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 38
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 39
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 40
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 35,
+            "Attack": 24,
+            "Speed": 10,
+            "Armor": 7,
+            "Crit": 7,
+            "Crit Dmg": 11
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 41
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 42
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "c7f5952be9fd1d0429b1497697d2ae3f",
+          "display_name": "Rebirth T. Rex",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 44
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 45
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 46
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 7,
+            "Attack": 63,
+            "Speed": 7,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 7,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 49
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 56,
+            "Attack": 21,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "45f4a51647b11ca4db3b34b728f1d045",
+          "display_name": "Arsionosaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 50
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "788dcb3260710214ca81ea153c41f9c3",
+          "display_name": "Koolatrodon",
+          "enhancement_level": 0,
+          "level": 14,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 25,
+            "Attack": 10,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 51
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 20,
+            "Attack": 20,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 15,
+            "Crit Dmg": 15
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 2,
+            "Attack": 4,
+            "Speed": 2,
+            "Armor": 2,
+            "Crit": 2,
+            "Crit Dmg": 2
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 52
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 53
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 15,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 33,
+            "Attack": 38,
+            "Speed": 11,
+            "Armor": 10,
+            "Crit": 7,
+            "Crit Dmg": 6
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        }
+      ],
+      "rank_band_start": 54
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 10,
+            "Attack": 32,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 55
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 30,
+            "Attack": 28,
+            "Speed": 7,
+            "Armor": 10,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 56
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 27,
+            "Attack": 39,
+            "Speed": 11,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 57
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 10,
+            "Attack": 13,
+            "Speed": 10,
+            "Armor": 10,
+            "Crit": 10,
+            "Crit Dmg": 10
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 1,
+            "Attack": 2,
+            "Speed": 1,
+            "Armor": 1,
+            "Crit": 1,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 59
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 36,
+            "Attack": 48,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        }
+      ],
+      "rank_band_start": 60
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 61
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 12,
+            "Attack": 40,
+            "Speed": 11,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 0,
+            "Speed": 7,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 62
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 10,
+            "Attack": 15,
+            "Speed": 10,
+            "Armor": 10,
+            "Crit": 9,
+            "Crit Dmg": 9
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 1,
+            "Attack": 2,
+            "Speed": 1,
+            "Armor": 1,
+            "Crit": 1,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 63
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "bb7fa80fe64e17c4695a083b5d21a64b",
+          "display_name": "Alioramus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 27,
+            "Attack": 36,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 7,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 64
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 65
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 66
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 67
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 10,
+            "Attack": 25,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 68
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 31,
+            "Attack": 36,
+            "Speed": 10,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "5b3c643519e061e42b171a8010fbced6",
+          "display_name": "Nothrocheirus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 69
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "55f82efac48346d4bab258e009cf9c97",
+          "display_name": "Paralititan",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 70
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 1,
+            "Attack": 2,
+            "Speed": 1,
+            "Armor": 1,
+            "Crit": 1,
+            "Crit Dmg": 1
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 71
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 72
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 24,
+            "Attack": 18,
+            "Speed": 11,
+            "Armor": 0,
+            "Crit": 6,
+            "Crit Dmg": 11
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 73
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 9,
+            "Attack": 54,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 74
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 75
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 12,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 76
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "44ec1b9095916674795d34bcafc444e3",
+          "display_name": "Peloroplites",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Omega",
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 77
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 79
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 8,
+            "Attack": 38,
+            "Speed": 5,
+            "Armor": 4,
+            "Crit": 4,
+            "Crit Dmg": 4
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "rank_band_start": 80
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 4,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 2,
+            "Attack": 2,
+            "Speed": 0,
+            "Armor": 1,
+            "Crit": 2,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 2,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 81
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 13,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 30,
+            "Attack": 61,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            },
+            {
+              "is_unlocked": true,
+              "unlock_level": 11
+            }
+          ]
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 9,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "cfb7e9d74c8dcb442ada92cfecd1427d",
+          "display_name": "Ticinosuchus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "44ec1b9095916674795d34bcafc444e3",
+          "display_name": "Peloroplites",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 82
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "fb32c4b72dd6ba444827e2ab971eb98d",
+          "display_name": "Pierce",
+          "enhancement_level": 0,
+          "level": 16,
+          "rarity": "Legendary"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 7,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "1677051a054b703429bdcf62f37a228b",
+          "display_name": "Dolores Toy",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 4,
+            "Attack": 0,
+            "Speed": 0,
+            "Armor": 3,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "702e43132be82904187520200da8cd01",
+          "display_name": "One Arm Baryonyx",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 0,
+            "Attack": 7,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 2,
+            "Attack": 5,
+            "Speed": 0,
+            "Armor": 0,
+            "Crit": 0,
+            "Crit Dmg": 0
+          },
+          "omega_ability_unlocks": []
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 83
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "5f2a8fb45db0e3e40953da22d4a3f8ac",
+          "display_name": "Coelotator",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 5,
+            "Attack": 5,
+            "Speed": 3,
+            "Armor": 3,
+            "Crit": 5,
+            "Crit Dmg": 5
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 6,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 5,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 84
+    },
+    {
+      "creatures": [
+        {
+          "creature_id": "3f3e780769b6fdd47b0dbf6bed1acc2d",
+          "display_name": "Guidraco",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Epic"
+        },
+        {
+          "creature_id": "50f4fc0a24fea1d49835b73047c26c3f",
+          "display_name": "Herrerasaurus",
+          "enhancement_level": 0,
+          "level": 11,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "05865dc28682e494dbef7f2ae5e211bb",
+          "display_name": "Arsinoitherium",
+          "enhancement_level": 0,
+          "level": 10,
+          "rarity": "Rare"
+        },
+        {
+          "creature_id": "f249e2c6472c9864eb6424e27583d402",
+          "display_name": "Little Eatie",
+          "enhancement_level": 0,
+          "level": 8,
+          "rarity": "Omega",
+          "omega_training_points": {
+            "Health": 9,
+            "Attack": 13,
+            "Speed": 9,
+            "Armor": 9,
+            "Crit": 8,
+            "Crit Dmg": 8
+          },
+          "omega_ability_unlocks": [
+            {
+              "is_unlocked": true,
+              "unlock_level": 6
+            }
+          ]
+        },
+        {
+          "creature_id": "e08085716ccb9a1488de4c84f7cfc061",
+          "display_name": "Megaraptor",
+          "enhancement_level": 0,
+          "level": 3,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "11600cfaa7caf3247b6ec05b58d0b988",
+          "display_name": "Coelophysis",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "65f5311186c9ff74d93667b653125b2b",
+          "display_name": "Shantungosaurus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        },
+        {
+          "creature_id": "d1acaac7338f98b44a1e8b33e993428c",
+          "display_name": "Nothronychus",
+          "enhancement_level": 0,
+          "level": 1,
+          "rarity": "Common"
+        }
+      ],
+      "rank_band_start": 85
+    }
+  ],
+  "schema_version": "jwa-dashboard.public.v2"
+}
